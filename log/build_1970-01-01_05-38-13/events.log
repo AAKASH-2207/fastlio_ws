@@ -1,0 +1,2428 @@
+[0.000000] (-) TimerEvent: {}
+[0.000573] (fast_lio) JobQueued: {'identifier': 'fast_lio', 'dependencies': OrderedDict()}
+[0.001038] (fast_lio) JobStarted: {'identifier': 'fast_lio'}
+[0.032501] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'cmake'}
+[0.038039] (fast_lio) Command: {'cmd': ['/home/kapooreng01/.local/bin/cmake', '/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2', '-DCMAKE_INSTALL_PREFIX=/home/kapooreng01/fastlio_ws/install/fast_lio'], 'cwd': '/home/kapooreng01/fastlio_ws/build/fast_lio', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'kapooreng01'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/kapooreng01/fastlio_ws/install/fast_lio/lib:/home/kapooreng01/livox_ws/install/livox_ros2_driver/lib:/home/kapooreng01/livox_ws/install/livox_interfaces/lib:/home/kapooreng01/ros2_gps/install/ublox_nav_sat_fix_hp_node/lib:/home/kapooreng01/ros2_gps/install/ublox_dgnss_node/lib:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs/lib:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces/lib:/home/kapooreng01/ros2_gps/install/ntrip_client_node/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/kapooreng01'), ('OLDPWD', '/home/kapooreng01'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '3668'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/kapooreng01/fastlio_ws/install:/home/kapooreng01/livox_ws/install:/home/kapooreng01/combined_commands/mapping_logger/install:/home/kapooreng01/ros2_gps/install:/home/kapooreng01/ros_imu_ws/install:/home/kapooreng01/yahboom_imu_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'kapooreng01'), ('_', '/home/kapooreng01/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'kapooreng01'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/kapooreng01/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jesono1:@/tmp/.ICE-unix/2841,unix/jesono1:/tmp/.ICE-unix/2841'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/504d60b3_c386_4457_82f0_ddcb0412d44e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/home/kapooreng01/fastlio_ws/install/fast_lio:/home/kapooreng01/livox_ws/install/livox_ros2_driver:/home/kapooreng01/livox_ws/install/livox_sdk_vendor:/home/kapooreng01/livox_ws/install/livox_interfaces:/home/kapooreng01/combined_commands/mapping_logger/install/mobile_mapping_logger:/home/kapooreng01/ros2_gps/install/ublox_dgnss:/home/kapooreng01/ros2_gps/install/ublox_nav_sat_fix_hp_node:/home/kapooreng01/ros2_gps/install/ublox_dgnss_node:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces:/home/kapooreng01/ros2_gps/install/ntrip_client_node:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/kapooreng01/fastlio_ws/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/home/kapooreng01/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/kapooreng01/ros_imu_ws/build/imu_ros2_device:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device/lib/python3.10/site-packages:/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages:/home/kapooreng01/livox_ws/install/livox_interfaces/local/lib/python3.10/dist-packages:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs/local/lib/python3.10/dist-packages:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/kapooreng01/fastlio_ws/install/fast_lio:/home/kapooreng01/livox_ws/install/livox_ros2_driver:/home/kapooreng01/livox_ws/install/livox_sdk_vendor:/home/kapooreng01/livox_ws/install/livox_interfaces:/home/kapooreng01/combined_commands/mapping_logger/install/mobile_mapping_logger:/home/kapooreng01/ros2_gps/install/ublox_dgnss:/home/kapooreng01/ros2_gps/install/ublox_nav_sat_fix_hp_node:/home/kapooreng01/ros2_gps/install/ublox_dgnss_node:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces:/home/kapooreng01/ros2_gps/install/ntrip_client_node:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble')]), 'shell': False}
+[0.099459] (-) TimerEvent: {}
+[0.200025] (-) TimerEvent: {}
+[0.300697] (-) TimerEvent: {}
+[0.401713] (-) TimerEvent: {}
+[0.415572] (fast_lio) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.416294] (fast_lio) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.416444] (fast_lio) StderrLine: {'line': b'  CMake.\n'}
+[0.416567] (fast_lio) StderrLine: {'line': b'\n'}
+[0.416676] (fast_lio) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.416784] (fast_lio) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.416908] (fast_lio) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.417006] (fast_lio) StderrLine: {'line': b'\n'}
+[0.417105] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[0.472274] (fast_lio) StderrLine: {'line': b'\x1b[0mCurrent CPU archtecture: aarch64\x1b[0m\n'}
+[0.481996] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:47 (find_package):\n'}
+[0.482490] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[0.482834] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[0.483123] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[0.483375] (fast_lio) StderrLine: {'line': b'\n'}
+[0.483689] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[0.483933] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[0.496537] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found version "3.10.12")\n'}
+[0.501798] (-) TimerEvent: {}
+[0.509658] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.602072] (-) TimerEvent: {}
+[0.703198] (-) TimerEvent: {}
+[0.804311] (-) TimerEvent: {}
+[0.905138] (-) TimerEvent: {}
+[1.006093] (-) TimerEvent: {}
+[1.038899] (fast_lio) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.106221] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.107058] (-) TimerEvent: {}
+[1.207875] (-) TimerEvent: {}
+[1.259921] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.269988] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.299146] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.308054] (-) TimerEvent: {}
+[1.345328] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.397732] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.408379] (-) TimerEvent: {}
+[1.509463] (-) TimerEvent: {}
+[1.537183] (fast_lio) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.546891] (fast_lio) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.609723] (-) TimerEvent: {}
+[1.710655] (-) TimerEvent: {}
+[1.811371] (-) TimerEvent: {}
+[1.827474] (fast_lio) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.911578] (-) TimerEvent: {}
+[2.012340] (-) TimerEvent: {}
+[2.016844] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[2.091385] (fast_lio) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[2.112467] (-) TimerEvent: {}
+[2.137072] (fast_lio) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[2.193719] (fast_lio) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[2.212659] (-) TimerEvent: {}
+[2.250400] (fast_lio) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[2.289774] (fast_lio) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[2.312834] (-) TimerEvent: {}
+[2.351267] (fast_lio) StdoutLine: {'line': b'-- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)\n'}
+[2.413016] (-) TimerEvent: {}
+[2.458931] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:146 (find_package):\n'}
+[2.459596] (fast_lio) StderrLine: {'line': b'  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT\n'}
+[2.459895] (fast_lio) StderrLine: {'line': b'  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the\n'}
+[2.460149] (fast_lio) StderrLine: {'line': b'  cmake_policy command to set the policy and suppress this warning.\n'}
+[2.460442] (fast_lio) StderrLine: {'line': b'\n'}
+[2.460673] (fast_lio) StderrLine: {'line': b'  CMake variable EIGEN_ROOT is set to:\n'}
+[2.460901] (fast_lio) StderrLine: {'line': b'\n'}
+[2.461117] (fast_lio) StderrLine: {'line': b'    /usr/include/eigen3\n'}
+[2.461333] (fast_lio) StderrLine: {'line': b'\n'}
+[2.461546] (fast_lio) StderrLine: {'line': b'  For compatibility, find_package is ignoring the variable, but code in a\n'}
+[2.461761] (fast_lio) StderrLine: {'line': b'  .cmake module might still use it.\n'}
+[2.461972] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.462178] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:299 (find_eigen)\n'}
+[2.462387] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[2.462598] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.462808] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[2.463260] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.463588] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[2.463830] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:60 (find_package)\n'}
+[2.464053] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.464271] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[2.476842] (fast_lio) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[2.477690] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):\n'}
+[2.478166] (fast_lio) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[2.478416] (fast_lio) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[2.478644] (fast_lio) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[2.478863] (fast_lio) StderrLine: {'line': b'\n'}
+[2.479076] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.479288] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)\n'}
+[2.479608] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[2.479858] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.480132] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[2.480355] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.480569] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[2.480781] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:60 (find_package)\n'}
+[2.480992] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.481203] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[2.513169] (-) TimerEvent: {}
+[2.534568] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:44 (find_package):\n'}
+[2.534970] (fast_lio) StderrLine: {'line': b'  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT\n'}
+[2.535103] (fast_lio) StderrLine: {'line': b'  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the\n'}
+[2.535219] (fast_lio) StderrLine: {'line': b'  cmake_policy command to set the policy and suppress this warning.\n'}
+[2.535354] (fast_lio) StderrLine: {'line': b'\n'}
+[2.535508] (fast_lio) StderrLine: {'line': b'  CMake variable FLANN_ROOT is set to:\n'}
+[2.535618] (fast_lio) StderrLine: {'line': b'\n'}
+[2.535720] (fast_lio) StderrLine: {'line': b'    /usr\n'}
+[2.535821] (fast_lio) StderrLine: {'line': b'\n'}
+[2.535919] (fast_lio) StderrLine: {'line': b'  For compatibility, find_package is ignoring the variable, but code in a\n'}
+[2.536017] (fast_lio) StderrLine: {'line': b'  .cmake module might still use it.\n'}
+[2.536116] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.536213] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:256 (find_package)\n'}
+[2.536306] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:301 (find_flann)\n'}
+[2.536400] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[2.536498] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.536597] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[2.536695] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.536796] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[2.536894] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:60 (find_package)\n'}
+[2.536992] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.537109] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[2.600062] (fast_lio) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)\n'}
+[2.613298] (-) TimerEvent: {}
+[2.713968] (-) TimerEvent: {}
+[2.814787] (-) TimerEvent: {}
+[2.915783] (-) TimerEvent: {}
+[3.016610] (-) TimerEvent: {}
+[3.117676] (-) TimerEvent: {}
+[3.218760] (-) TimerEvent: {}
+[3.319852] (-) TimerEvent: {}
+[3.420718] (-) TimerEvent: {}
+[3.521759] (-) TimerEvent: {}
+[3.622586] (-) TimerEvent: {}
+[3.723584] (-) TimerEvent: {}
+[3.824340] (-) TimerEvent: {}
+[3.925096] (-) TimerEvent: {}
+[4.025844] (-) TimerEvent: {}
+[4.126505] (-) TimerEvent: {}
+[4.227463] (-) TimerEvent: {}
+[4.328475] (-) TimerEvent: {}
+[4.429239] (-) TimerEvent: {}
+[4.486174] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[4.501037] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[4.529414] (-) TimerEvent: {}
+[4.630145] (-) TimerEvent: {}
+[4.730852] (-) TimerEvent: {}
+[4.831567] (-) TimerEvent: {}
+[4.932314] (-) TimerEvent: {}
+[5.033062] (-) TimerEvent: {}
+[5.080715] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):\n'}
+[5.081331] (fast_lio) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[5.081614] (fast_lio) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[5.081864] (fast_lio) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[5.082098] (fast_lio) StderrLine: {'line': b'\n'}
+[5.082344] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[5.082570] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)\n'}
+[5.082789] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[5.083005] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[5.083220] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[5.083581] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[5.083832] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[5.084086] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:60 (find_package)\n'}
+[5.084311] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[5.084527] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[5.106642] (fast_lio) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[5.120763] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[5.133205] (-) TimerEvent: {}
+[5.134045] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[5.233394] (-) TimerEvent: {}
+[5.334167] (-) TimerEvent: {}
+[5.434853] (-) TimerEvent: {}
+[5.535456] (-) TimerEvent: {}
+[5.636027] (-) TimerEvent: {}
+[5.736608] (-) TimerEvent: {}
+[5.754346] (fast_lio) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[5.836750] (-) TimerEvent: {}
+[5.937326] (-) TimerEvent: {}
+[6.037890] (-) TimerEvent: {}
+[6.138436] (-) TimerEvent: {}
+[6.239002] (-) TimerEvent: {}
+[6.339654] (-) TimerEvent: {}
+[6.404771] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[6.439844] (-) TimerEvent: {}
+[6.540572] (-) TimerEvent: {}
+[6.641302] (-) TimerEvent: {}
+[6.742051] (-) TimerEvent: {}
+[6.842805] (-) TimerEvent: {}
+[6.943550] (-) TimerEvent: {}
+[7.044291] (-) TimerEvent: {}
+[7.046430] (fast_lio) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[7.050717] (fast_lio) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[7.144464] (-) TimerEvent: {}
+[7.245202] (-) TimerEvent: {}
+[7.264605] (fast_lio) StdoutLine: {'line': b'-- Found livox_ros2_driver: 0.0.1 (/home/kapooreng01/livox_ws/install/livox_ros2_driver/share/livox_ros2_driver/cmake)\n'}
+[7.345391] (-) TimerEvent: {}
+[7.355121] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[7.392613] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:81 (find_package):\n'}
+[7.393129] (fast_lio) StderrLine: {'line': b'  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.\n'}
+[7.393299] (fast_lio) StderrLine: {'line': b'  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy\n'}
+[7.393427] (fast_lio) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[7.393540] (fast_lio) StderrLine: {'line': b'\n'}
+[7.393646] (fast_lio) StderrLine: {'line': b'  CMake variable PCL_ROOT is set to:\n'}
+[7.393752] (fast_lio) StderrLine: {'line': b'\n'}
+[7.393853] (fast_lio) StderrLine: {'line': b'    /usr\n'}
+[7.393955] (fast_lio) StderrLine: {'line': b'\n'}
+[7.394056] (fast_lio) StderrLine: {'line': b'  For compatibility, CMake is ignoring the variable.\n'}
+[7.394199] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[7.394304] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[7.409855] (fast_lio) StderrLine: {'line': b'\x1b[0mEigen:/usr/include/eigen3\x1b[0m\n'}
+[7.410508] (fast_lio) StdoutLine: {'line': b'-- PCL: /usr/include/pcl-1.12\n'}
+[7.445629] (-) TimerEvent: {}
+[7.546487] (-) TimerEvent: {}
+[7.647173] (-) TimerEvent: {}
+[7.747906] (-) TimerEvent: {}
+[7.848725] (-) TimerEvent: {}
+[7.949508] (-) TimerEvent: {}
+[8.050280] (-) TimerEvent: {}
+[8.150940] (-) TimerEvent: {}
+[8.252025] (-) TimerEvent: {}
+[8.353021] (-) TimerEvent: {}
+[8.454251] (-) TimerEvent: {}
+[8.508863] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[8.554507] (-) TimerEvent: {}
+[8.655659] (-) TimerEvent: {}
+[8.756398] (-) TimerEvent: {}
+[8.857368] (-) TimerEvent: {}
+[8.958315] (-) TimerEvent: {}
+[9.059174] (-) TimerEvent: {}
+[9.160132] (-) TimerEvent: {}
+[9.260911] (-) TimerEvent: {}
+[9.361849] (-) TimerEvent: {}
+[9.462840] (-) TimerEvent: {}
+[9.563888] (-) TimerEvent: {}
+[9.664679] (-) TimerEvent: {}
+[9.765238] (-) TimerEvent: {}
+[9.865890] (-) TimerEvent: {}
+[9.966799] (-) TimerEvent: {}
+[10.067802] (-) TimerEvent: {}
+[10.168660] (-) TimerEvent: {}
+[10.269308] (-) TimerEvent: {}
+[10.369871] (-) TimerEvent: {}
+[10.409893] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[10.470048] (-) TimerEvent: {}
+[10.570690] (-) TimerEvent: {}
+[10.671614] (-) TimerEvent: {}
+[10.772502] (-) TimerEvent: {}
+[10.873419] (-) TimerEvent: {}
+[10.974549] (-) TimerEvent: {}
+[11.075470] (-) TimerEvent: {}
+[11.176317] (-) TimerEvent: {}
+[11.187213] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[11.199316] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):\n'}
+[11.200033] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[11.200186] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[11.200324] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[11.200486] (fast_lio) StderrLine: {'line': b'\n'}
+[11.200609] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[11.200747] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[11.200877] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[11.201012] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:90 (rosidl_generate_interfaces)\n'}
+[11.201143] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[11.201282] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[11.261295] (fast_lio) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[11.264348] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):\n'}
+[11.264704] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[11.264845] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[11.264965] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[11.265077] (fast_lio) StderrLine: {'line': b'\n'}
+[11.265184] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[11.265290] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[11.265396] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[11.265503] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[11.265606] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:90 (rosidl_generate_interfaces)\n'}
+[11.265705] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[11.265860] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[11.276434] (-) TimerEvent: {}
+[11.317301] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):\n'}
+[11.318494] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[11.319477] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[11.319910] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[11.320719] (fast_lio) StderrLine: {'line': b'\n'}
+[11.321115] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[11.321348] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[11.322002] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[11.322186] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[11.322412] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:90 (rosidl_generate_interfaces)\n'}
+[11.322586] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[11.322740] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[11.323793] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")\n'}
+[11.324234] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[11.324417] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[11.324588] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so\n'}
+[11.376687] (-) TimerEvent: {}
+[11.477578] (-) TimerEvent: {}
+[11.578544] (-) TimerEvent: {}
+[11.679560] (-) TimerEvent: {}
+[11.780438] (-) TimerEvent: {}
+[11.870824] (fast_lio) StdoutLine: {'line': b'-- Configuring done (11.5s)\n'}
+[11.880596] (-) TimerEvent: {}
+[11.981350] (-) TimerEvent: {}
+[12.081940] (-) TimerEvent: {}
+[12.182637] (-) TimerEvent: {}
+[12.228603] (fast_lio) StdoutLine: {'line': b'-- Generating done (0.4s)\n'}
+[12.282770] (-) TimerEvent: {}
+[12.383349] (-) TimerEvent: {}
+[12.483924] (-) TimerEvent: {}
+[12.504134] (fast_lio) StdoutLine: {'line': b'-- Build files have been written to: /home/kapooreng01/fastlio_ws/build/fast_lio\n'}
+[12.574858] (fast_lio) CommandEnded: {'returncode': 0}
+[12.576663] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'build'}
+[12.578720] (fast_lio) Command: {'cmd': ['/home/kapooreng01/.local/bin/cmake', '--build', '/home/kapooreng01/fastlio_ws/build/fast_lio', '--', '-j6', '-l6'], 'cwd': '/home/kapooreng01/fastlio_ws/build/fast_lio', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'kapooreng01'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/kapooreng01/fastlio_ws/install/fast_lio/lib:/home/kapooreng01/livox_ws/install/livox_ros2_driver/lib:/home/kapooreng01/livox_ws/install/livox_interfaces/lib:/home/kapooreng01/ros2_gps/install/ublox_nav_sat_fix_hp_node/lib:/home/kapooreng01/ros2_gps/install/ublox_dgnss_node/lib:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs/lib:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces/lib:/home/kapooreng01/ros2_gps/install/ntrip_client_node/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/kapooreng01'), ('OLDPWD', '/home/kapooreng01'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '3668'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/kapooreng01/fastlio_ws/install:/home/kapooreng01/livox_ws/install:/home/kapooreng01/combined_commands/mapping_logger/install:/home/kapooreng01/ros2_gps/install:/home/kapooreng01/ros_imu_ws/install:/home/kapooreng01/yahboom_imu_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'kapooreng01'), ('_', '/home/kapooreng01/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'kapooreng01'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/kapooreng01/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jesono1:@/tmp/.ICE-unix/2841,unix/jesono1:/tmp/.ICE-unix/2841'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/504d60b3_c386_4457_82f0_ddcb0412d44e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/home/kapooreng01/fastlio_ws/install/fast_lio:/home/kapooreng01/livox_ws/install/livox_ros2_driver:/home/kapooreng01/livox_ws/install/livox_sdk_vendor:/home/kapooreng01/livox_ws/install/livox_interfaces:/home/kapooreng01/combined_commands/mapping_logger/install/mobile_mapping_logger:/home/kapooreng01/ros2_gps/install/ublox_dgnss:/home/kapooreng01/ros2_gps/install/ublox_nav_sat_fix_hp_node:/home/kapooreng01/ros2_gps/install/ublox_dgnss_node:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces:/home/kapooreng01/ros2_gps/install/ntrip_client_node:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/kapooreng01/fastlio_ws/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/home/kapooreng01/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/kapooreng01/ros_imu_ws/build/imu_ros2_device:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device/lib/python3.10/site-packages:/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages:/home/kapooreng01/livox_ws/install/livox_interfaces/local/lib/python3.10/dist-packages:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs/local/lib/python3.10/dist-packages:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/kapooreng01/fastlio_ws/install/fast_lio:/home/kapooreng01/livox_ws/install/livox_ros2_driver:/home/kapooreng01/livox_ws/install/livox_sdk_vendor:/home/kapooreng01/livox_ws/install/livox_interfaces:/home/kapooreng01/combined_commands/mapping_logger/install/mobile_mapping_logger:/home/kapooreng01/ros2_gps/install/ublox_dgnss:/home/kapooreng01/ros2_gps/install/ublox_nav_sat_fix_hp_node:/home/kapooreng01/ros2_gps/install/ublox_dgnss_node:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces:/home/kapooreng01/ros2_gps/install/ntrip_client_node:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble')]), 'shell': False}
+[12.584078] (-) TimerEvent: {}
+[12.684742] (-) TimerEvent: {}
+[12.762203] (fast_lio) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[12.763044] (fast_lio) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[12.763355] (fast_lio) StderrLine: {'line': b'  CMake.\n'}
+[12.763556] (fast_lio) StderrLine: {'line': b'\n'}
+[12.763702] (fast_lio) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[12.763900] (fast_lio) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[12.764035] (fast_lio) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[12.764213] (fast_lio) StderrLine: {'line': b'\n'}
+[12.764348] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[12.776727] (fast_lio) StderrLine: {'line': b'\x1b[0mCurrent CPU archtecture: aarch64\x1b[0m\n'}
+[12.782277] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:47 (find_package):\n'}
+[12.782561] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[12.782710] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[12.782840] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[12.782959] (fast_lio) StderrLine: {'line': b'\n'}
+[12.783074] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[12.783226] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[12.784796] (-) TimerEvent: {}
+[12.785670] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found version "3.10.12")\n'}
+[12.786828] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[12.884971] (-) TimerEvent: {}
+[12.985766] (-) TimerEvent: {}
+[13.086749] (-) TimerEvent: {}
+[13.187532] (-) TimerEvent: {}
+[13.256299] (fast_lio) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[13.286588] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[13.287644] (-) TimerEvent: {}
+[13.368501] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[13.373934] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[13.387673] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[13.388057] (-) TimerEvent: {}
+[13.411026] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[13.441401] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[13.488235] (-) TimerEvent: {}
+[13.520091] (fast_lio) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[13.523607] (fast_lio) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[13.588458] (-) TimerEvent: {}
+[13.689210] (-) TimerEvent: {}
+[13.751289] (fast_lio) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[13.789350] (-) TimerEvent: {}
+[13.871085] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[13.889487] (-) TimerEvent: {}
+[13.915299] (fast_lio) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[13.945839] (fast_lio) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[13.985475] (fast_lio) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[13.989568] (-) TimerEvent: {}
+[14.026953] (fast_lio) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[14.049582] (fast_lio) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[14.089736] (-) TimerEvent: {}
+[14.095916] (fast_lio) StdoutLine: {'line': b'-- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)\n'}
+[14.173156] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:146 (find_package):\n'}
+[14.173600] (fast_lio) StderrLine: {'line': b'  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT\n'}
+[14.173738] (fast_lio) StderrLine: {'line': b'  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the\n'}
+[14.173856] (fast_lio) StderrLine: {'line': b'  cmake_policy command to set the policy and suppress this warning.\n'}
+[14.173968] (fast_lio) StderrLine: {'line': b'\n'}
+[14.174074] (fast_lio) StderrLine: {'line': b'  CMake variable EIGEN_ROOT is set to:\n'}
+[14.174179] (fast_lio) StderrLine: {'line': b'\n'}
+[14.174277] (fast_lio) StderrLine: {'line': b'    /usr/include/eigen3\n'}
+[14.174379] (fast_lio) StderrLine: {'line': b'\n'}
+[14.174478] (fast_lio) StderrLine: {'line': b'  For compatibility, find_package is ignoring the variable, but code in a\n'}
+[14.174577] (fast_lio) StderrLine: {'line': b'  .cmake module might still use it.\n'}
+[14.174674] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[14.174774] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:299 (find_eigen)\n'}
+[14.174872] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[14.174971] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[14.175070] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[14.175167] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[14.175265] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[14.175365] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:60 (find_package)\n'}
+[14.175499] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[14.175601] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[14.184977] (fast_lio) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[14.185662] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):\n'}
+[14.185813] (fast_lio) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[14.185922] (fast_lio) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[14.186025] (fast_lio) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[14.186125] (fast_lio) StderrLine: {'line': b'\n'}
+[14.186222] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[14.186320] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)\n'}
+[14.186419] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[14.186517] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[14.186616] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[14.186713] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[14.186809] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[14.186905] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:60 (find_package)\n'}
+[14.187001] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[14.187098] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[14.189790] (-) TimerEvent: {}
+[14.206853] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:44 (find_package):\n'}
+[14.207167] (fast_lio) StderrLine: {'line': b'  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT\n'}
+[14.207292] (fast_lio) StderrLine: {'line': b'  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the\n'}
+[14.207427] (fast_lio) StderrLine: {'line': b'  cmake_policy command to set the policy and suppress this warning.\n'}
+[14.207591] (fast_lio) StderrLine: {'line': b'\n'}
+[14.207697] (fast_lio) StderrLine: {'line': b'  CMake variable FLANN_ROOT is set to:\n'}
+[14.207799] (fast_lio) StderrLine: {'line': b'\n'}
+[14.207897] (fast_lio) StderrLine: {'line': b'    /usr\n'}
+[14.207994] (fast_lio) StderrLine: {'line': b'\n'}
+[14.208090] (fast_lio) StderrLine: {'line': b'  For compatibility, find_package is ignoring the variable, but code in a\n'}
+[14.208191] (fast_lio) StderrLine: {'line': b'  .cmake module might still use it.\n'}
+[14.208289] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[14.208386] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:256 (find_package)\n'}
+[14.208483] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:301 (find_flann)\n'}
+[14.208579] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[14.208677] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[14.208788] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[14.208888] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[14.208986] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[14.209082] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:60 (find_package)\n'}
+[14.209179] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[14.209290] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[14.258375] (fast_lio) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)\n'}
+[14.289937] (-) TimerEvent: {}
+[14.390491] (-) TimerEvent: {}
+[14.491155] (-) TimerEvent: {}
+[14.592229] (-) TimerEvent: {}
+[14.693024] (-) TimerEvent: {}
+[14.793727] (-) TimerEvent: {}
+[14.894403] (-) TimerEvent: {}
+[14.995063] (-) TimerEvent: {}
+[15.095753] (-) TimerEvent: {}
+[15.196333] (-) TimerEvent: {}
+[15.217405] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[15.234326] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[15.296476] (-) TimerEvent: {}
+[15.397154] (-) TimerEvent: {}
+[15.497778] (-) TimerEvent: {}
+[15.598354] (-) TimerEvent: {}
+[15.698937] (-) TimerEvent: {}
+[15.792095] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):\n'}
+[15.792737] (fast_lio) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[15.792924] (fast_lio) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[15.793046] (fast_lio) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[15.793169] (fast_lio) StderrLine: {'line': b'\n'}
+[15.793282] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[15.793388] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)\n'}
+[15.793490] (fast_lio) StderrLine: {'line': b'  /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[15.793593] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[15.793695] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[15.793793] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[15.793890] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[15.793987] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:60 (find_package)\n'}
+[15.794081] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[15.794176] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[15.799006] (-) TimerEvent: {}
+[15.819458] (fast_lio) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[15.833257] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[15.848868] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[15.899198] (-) TimerEvent: {}
+[15.999989] (-) TimerEvent: {}
+[16.100744] (-) TimerEvent: {}
+[16.201487] (-) TimerEvent: {}
+[16.302190] (-) TimerEvent: {}
+[16.402820] (-) TimerEvent: {}
+[16.413991] (fast_lio) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[16.502998] (-) TimerEvent: {}
+[16.603964] (-) TimerEvent: {}
+[16.704667] (-) TimerEvent: {}
+[16.805426] (-) TimerEvent: {}
+[16.906181] (-) TimerEvent: {}
+[17.005961] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[17.006600] (-) TimerEvent: {}
+[17.107168] (-) TimerEvent: {}
+[17.207932] (-) TimerEvent: {}
+[17.308696] (-) TimerEvent: {}
+[17.409552] (-) TimerEvent: {}
+[17.510328] (-) TimerEvent: {}
+[17.611111] (-) TimerEvent: {}
+[17.626956] (fast_lio) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[17.629807] (fast_lio) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[17.711279] (-) TimerEvent: {}
+[17.780006] (fast_lio) StdoutLine: {'line': b'-- Found livox_ros2_driver: 0.0.1 (/home/kapooreng01/livox_ws/install/livox_ros2_driver/share/livox_ros2_driver/cmake)\n'}
+[17.811436] (-) TimerEvent: {}
+[17.835724] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[17.863641] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:81 (find_package):\n'}
+[17.864288] (fast_lio) StderrLine: {'line': b'  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.\n'}
+[17.864616] (fast_lio) StderrLine: {'line': b'  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy\n'}
+[17.864880] (fast_lio) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[17.865124] (fast_lio) StderrLine: {'line': b'\n'}
+[17.865417] (fast_lio) StderrLine: {'line': b'  CMake variable PCL_ROOT is set to:\n'}
+[17.865651] (fast_lio) StderrLine: {'line': b'\n'}
+[17.865870] (fast_lio) StderrLine: {'line': b'    /usr\n'}
+[17.866083] (fast_lio) StderrLine: {'line': b'\n'}
+[17.866350] (fast_lio) StderrLine: {'line': b'  For compatibility, CMake is ignoring the variable.\n'}
+[17.866569] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[17.866781] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[17.877762] (fast_lio) StderrLine: {'line': b'\x1b[0mEigen:/usr/include/eigen3\x1b[0m\n'}
+[17.878295] (fast_lio) StdoutLine: {'line': b'-- PCL: /usr/include/pcl-1.12\n'}
+[17.911707] (-) TimerEvent: {}
+[18.034974] (-) TimerEvent: {}
+[18.135901] (-) TimerEvent: {}
+[18.236751] (-) TimerEvent: {}
+[18.337385] (-) TimerEvent: {}
+[18.438089] (-) TimerEvent: {}
+[18.538754] (-) TimerEvent: {}
+[18.639763] (-) TimerEvent: {}
+[18.740653] (-) TimerEvent: {}
+[18.841500] (-) TimerEvent: {}
+[18.925178] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[18.941677] (-) TimerEvent: {}
+[19.042517] (-) TimerEvent: {}
+[19.143498] (-) TimerEvent: {}
+[19.244085] (-) TimerEvent: {}
+[19.344745] (-) TimerEvent: {}
+[19.445744] (-) TimerEvent: {}
+[19.546606] (-) TimerEvent: {}
+[19.647631] (-) TimerEvent: {}
+[19.748605] (-) TimerEvent: {}
+[19.849310] (-) TimerEvent: {}
+[19.949977] (-) TimerEvent: {}
+[20.050863] (-) TimerEvent: {}
+[20.151884] (-) TimerEvent: {}
+[20.252840] (-) TimerEvent: {}
+[20.353581] (-) TimerEvent: {}
+[20.454352] (-) TimerEvent: {}
+[20.555321] (-) TimerEvent: {}
+[20.656301] (-) TimerEvent: {}
+[20.757022] (-) TimerEvent: {}
+[20.857791] (-) TimerEvent: {}
+[20.901686] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[20.957947] (-) TimerEvent: {}
+[21.058839] (-) TimerEvent: {}
+[21.159547] (-) TimerEvent: {}
+[21.260180] (-) TimerEvent: {}
+[21.360743] (-) TimerEvent: {}
+[21.461383] (-) TimerEvent: {}
+[21.562271] (-) TimerEvent: {}
+[21.663356] (-) TimerEvent: {}
+[21.665612] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[21.676908] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):\n'}
+[21.677553] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[21.677833] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[21.678186] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[21.678411] (fast_lio) StderrLine: {'line': b'\n'}
+[21.678613] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[21.678831] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[21.679023] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[21.679213] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:90 (rosidl_generate_interfaces)\n'}
+[21.679426] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[21.679637] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[21.736713] (fast_lio) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[21.738019] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):\n'}
+[21.738462] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[21.738742] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[21.739000] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[21.739297] (fast_lio) StderrLine: {'line': b'\n'}
+[21.739613] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[21.739858] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[21.740092] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[21.740379] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[21.740609] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:90 (rosidl_generate_interfaces)\n'}
+[21.740829] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[21.741048] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[21.763583] (-) TimerEvent: {}
+[21.802157] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):\n'}
+[21.802854] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[21.803168] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[21.803461] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[21.803729] (fast_lio) StderrLine: {'line': b'\n'}
+[21.803928] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[21.804082] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[21.804240] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[21.804407] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[21.804555] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:90 (rosidl_generate_interfaces)\n'}
+[21.804663] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[21.804770] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[21.810847] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")\n'}
+[21.811361] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[21.811562] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[21.811687] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so\n'}
+[21.863700] (-) TimerEvent: {}
+[21.964440] (-) TimerEvent: {}
+[22.065364] (-) TimerEvent: {}
+[22.166245] (-) TimerEvent: {}
+[22.266950] (-) TimerEvent: {}
+[22.341804] (fast_lio) StdoutLine: {'line': b'-- Configuring done (9.6s)\n'}
+[22.367064] (-) TimerEvent: {}
+[22.467653] (-) TimerEvent: {}
+[22.552029] (fast_lio) StdoutLine: {'line': b'-- Generating done (0.2s)\n'}
+[22.567777] (-) TimerEvent: {}
+[22.668305] (-) TimerEvent: {}
+[22.768868] (-) TimerEvent: {}
+[22.852401] (fast_lio) StdoutLine: {'line': b'-- Build files have been written to: /home/kapooreng01/fastlio_ws/build/fast_lio\n'}
+[22.869020] (-) TimerEvent: {}
+[22.961489] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_generator_c.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[22.963054] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File '/home/kapooreng01/fastlio_ws/build/fast_lio/fast_lio__rs/CMakeFiles/fast_lio__rs.dir/compiler_depend.make' has modification time 1779103174 s in the future\n"}
+[22.963850] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/ament_cmake_python_symlink_fast_lio.dir/compiler_depend.make' has modification time 1779103173 s in the future\n"}
+[22.964380] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__cpp.dir/compiler_depend.make' has modification time 1779103173 s in the future\n"}
+[22.969172] (-) TimerEvent: {}
+[22.976314] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[22.977261] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[22.977678] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[22.978008] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/ament_cmake_python_symlink_fast_lio.dir/compiler_depend.make' has modification time 1779103173 s in the future\n"}
+[22.979511] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__cpp.dir/compiler_depend.make' has modification time 1779103173 s in the future\n"}
+[22.979852] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[22.981764] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File '/home/kapooreng01/fastlio_ws/build/fast_lio/fast_lio__rs/CMakeFiles/fast_lio__rs.dir/compiler_depend.make' has modification time 1779103174 s in the future\n"}
+[22.982178] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[22.982349] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[22.985322] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[22.985830] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_generator_c.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[22.987932] (fast_lio) StdoutLine: {'line': b'[  2%] Built target fast_lio__cpp\n'}
+[22.992411] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[22.992913] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[22.993381] (fast_lio) StdoutLine: {'line': b'[  5%] Built target fast_lio__rs\n'}
+[22.994920] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[22.996377] (fast_lio) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_symlink_fast_lio\n'}
+[22.998177] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_cpp.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.004201] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/ament_cmake_python_build_fast_lio_egg.dir/compiler_depend.make' has modification time 1779103173 s in the future\n"}
+[23.004705] (fast_lio) StdoutLine: {'line': b'[ 13%] Built target fast_lio__rosidl_generator_c\n'}
+[23.010251] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.011041] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.012807] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.015318] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.016382] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.017052] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.018388] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_cpp.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.019342] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.023753] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.026922] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.027392] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.027634] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.030761] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/ament_cmake_python_build_fast_lio_egg.dir/compiler_depend.make' has modification time 1779103173 s in the future\n"}
+[23.033125] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.036233] (fast_lio) StdoutLine: {'line': b'[ 22%] Built target fast_lio__rosidl_typesupport_introspection_c\n'}
+[23.038515] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.039788] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_c.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.049568] (fast_lio) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fast_lio/msg/detail/dds_fastrtps/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[23.050234] (fast_lio) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fast_lio/msg/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[23.050544] (fast_lio) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fast_lio/msg/detail/pose6_d__type_support_c.cpp.o\x1b[0m\n'}
+[23.053984] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.056512] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_c.dir/flags.make' has modification time 1779103173 s in the future\n"}
+[23.056814] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.058647] (fast_lio) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fast_lio/msg/detail/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[23.066940] (fast_lio) StdoutLine: {'line': b'[ 41%] Built target fast_lio__rosidl_typesupport_c\n'}
+[23.069376] (-) TimerEvent: {}
+[23.169910] (-) TimerEvent: {}
+[23.270519] (-) TimerEvent: {}
+[23.371130] (-) TimerEvent: {}
+[23.471784] (-) TimerEvent: {}
+[23.548087] (fast_lio) StdoutLine: {'line': b'running egg_info\n'}
+[23.550604] (fast_lio) StdoutLine: {'line': b'writing fast_lio.egg-info/PKG-INFO\n'}
+[23.551538] (fast_lio) StdoutLine: {'line': b'writing dependency_links to fast_lio.egg-info/dependency_links.txt\n'}
+[23.552956] (fast_lio) StdoutLine: {'line': b'writing top-level names to fast_lio.egg-info/top_level.txt\n'}
+[23.565435] (fast_lio) StdoutLine: {'line': b"reading manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[23.567603] (fast_lio) StdoutLine: {'line': b"writing manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[23.571889] (-) TimerEvent: {}
+[23.643135] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[23.653411] (fast_lio) StdoutLine: {'line': b'[ 41%] Built target ament_cmake_python_build_fast_lio_egg\n'}
+[23.672055] (-) TimerEvent: {}
+[23.772690] (-) TimerEvent: {}
+[23.873331] (-) TimerEvent: {}
+[23.973969] (-) TimerEvent: {}
+[24.074877] (-) TimerEvent: {}
+[24.175854] (-) TimerEvent: {}
+[24.267159] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.276017] (-) TimerEvent: {}
+[24.277640] (fast_lio) StdoutLine: {'line': b'[ 47%] Built target fast_lio__rosidl_typesupport_cpp\n'}
+[24.286416] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fastlio_mapping.dir/flags.make' has modification time 1779103172 s in the future\n"}
+[24.351503] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.368889] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fastlio_mapping.dir/flags.make' has modification time 1779103172 s in the future\n"}
+[24.369799] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.376191] (-) TimerEvent: {}
+[24.379352] (fast_lio) StdoutLine: {'line': b'[ 52%] Built target fast_lio__rosidl_typesupport_introspection_cpp\n'}
+[24.403090] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.412635] (fast_lio) StdoutLine: {'line': b'[ 58%] Built target fast_lio__rosidl_typesupport_fastrtps_c\n'}
+[24.476340] (-) TimerEvent: {}
+[24.577015] (-) TimerEvent: {}
+[24.581203] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.592240] (fast_lio) StdoutLine: {'line': b'[ 63%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp\n'}
+[24.597832] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio.dir/compiler_depend.make' has modification time 1779103172 s in the future\n"}
+[24.614145] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.619859] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio.dir/compiler_depend.make' has modification time 1779103172 s in the future\n"}
+[24.620665] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.632562] (fast_lio) StdoutLine: {'line': b'[ 63%] Built target fast_lio\n'}
+[24.637791] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File '/home/kapooreng01/fastlio_ws/build/fast_lio/fast_lio__py/CMakeFiles/fast_lio__py.dir/compiler_depend.make' has modification time 1779103172 s in the future\n"}
+[24.650642] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.653468] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File '/home/kapooreng01/fastlio_ws/build/fast_lio/fast_lio__py/CMakeFiles/fast_lio__py.dir/compiler_depend.make' has modification time 1779103172 s in the future\n"}
+[24.653782] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.661548] (fast_lio) StdoutLine: {'line': b'[ 66%] Built target fast_lio__py\n'}
+[24.670828] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_generator_py.dir/flags.make' has modification time 1779103172 s in the future\n"}
+[24.677123] (-) TimerEvent: {}
+[24.689788] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[24.696750] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_generator_py.dir/flags.make' has modification time 1779103172 s in the future\n"}
+[24.709761] (fast_lio) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_py.dir/rosidl_generator_py/fast_lio/msg/_pose6_d_s.c.o\x1b[0m\n'}
+[24.712658] (fast_lio) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/preprocess.cpp.o\x1b[0m\n'}
+[24.713085] (fast_lio) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/laserMapping.cpp.o\x1b[0m\n'}
+[24.714712] (fast_lio) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/include/ikd-Tree/ikd_Tree.cpp.o\x1b[0m\n'}
+[24.777278] (-) TimerEvent: {}
+[24.877927] (-) TimerEvent: {}
+[24.978523] (-) TimerEvent: {}
+[25.079110] (-) TimerEvent: {}
+[25.084969] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[25.093671] (fast_lio) StdoutLine: {'line': b'[ 80%] Built target fast_lio__rosidl_generator_py\n'}
+[25.097509] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1779103171 s in the future\n"}
+[25.099288] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1779103171 s in the future\n"}
+[25.102200] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1779103171 s in the future\n"}
+[25.116902] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[25.119234] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[25.120731] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1779103171 s in the future\n"}
+[25.121366] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[25.126139] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1779103171 s in the future\n"}
+[25.130735] (fast_lio) StderrLine: {'line': b"gmake[2]: Warning: File 'CMakeFiles/fast_lio__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1779103171 s in the future\n"}
+[25.131148] (fast_lio) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[25.151198] (fast_lio) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[25.154108] (fast_lio) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[25.179287] (-) TimerEvent: {}
+[25.280134] (-) TimerEvent: {}
+[25.352984] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[25.364886] (fast_lio) StdoutLine: {'line': b'[ 91%] Built target fast_lio__rosidl_typesupport_c__pyext\n'}
+[25.377751] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[25.380212] (-) TimerEvent: {}
+[25.386960] (fast_lio) StdoutLine: {'line': b'[ 94%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext\n'}
+[25.432090] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[25.444300] (fast_lio) StdoutLine: {'line': b'[ 97%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext\n'}
+[25.480466] (-) TimerEvent: {}
+[25.581259] (-) TimerEvent: {}
+[25.681845] (-) TimerEvent: {}
+[25.782485] (-) TimerEvent: {}
+[25.883158] (-) TimerEvent: {}
+[25.984233] (-) TimerEvent: {}
+[26.084853] (-) TimerEvent: {}
+[26.185427] (-) TimerEvent: {}
+[26.286071] (-) TimerEvent: {}
+[26.386650] (-) TimerEvent: {}
+[26.487208] (-) TimerEvent: {}
+[26.587843] (-) TimerEvent: {}
+[26.688435] (-) TimerEvent: {}
+[26.789042] (-) TimerEvent: {}
+[26.889704] (-) TimerEvent: {}
+[26.990317] (-) TimerEvent: {}
+[27.090939] (-) TimerEvent: {}
+[27.191598] (-) TimerEvent: {}
+[27.292295] (-) TimerEvent: {}
+[27.392988] (-) TimerEvent: {}
+[27.493784] (-) TimerEvent: {}
+[27.594399] (-) TimerEvent: {}
+[27.695001] (-) TimerEvent: {}
+[27.795690] (-) TimerEvent: {}
+[27.896466] (-) TimerEvent: {}
+[27.999480] (-) TimerEvent: {}
+[28.111089] (-) TimerEvent: {}
+[28.212128] (-) TimerEvent: {}
+[28.312809] (-) TimerEvent: {}
+[28.414031] (-) TimerEvent: {}
+[28.514611] (-) TimerEvent: {}
+[28.615181] (-) TimerEvent: {}
+[28.715817] (-) TimerEvent: {}
+[28.816412] (-) TimerEvent: {}
+[28.917008] (-) TimerEvent: {}
+[29.017605] (-) TimerEvent: {}
+[29.118202] (-) TimerEvent: {}
+[29.218821] (-) TimerEvent: {}
+[29.319507] (-) TimerEvent: {}
+[29.420121] (-) TimerEvent: {}
+[29.520736] (-) TimerEvent: {}
+[29.621358] (-) TimerEvent: {}
+[29.721967] (-) TimerEvent: {}
+[29.822600] (-) TimerEvent: {}
+[29.923303] (-) TimerEvent: {}
+[30.023945] (-) TimerEvent: {}
+[30.124517] (-) TimerEvent: {}
+[30.225170] (-) TimerEvent: {}
+[30.325780] (-) TimerEvent: {}
+[30.426392] (-) TimerEvent: {}
+[30.527099] (-) TimerEvent: {}
+[30.627777] (-) TimerEvent: {}
+[30.728536] (-) TimerEvent: {}
+[30.829163] (-) TimerEvent: {}
+[30.929766] (-) TimerEvent: {}
+[31.030402] (-) TimerEvent: {}
+[31.131058] (-) TimerEvent: {}
+[31.231861] (-) TimerEvent: {}
+[31.332525] (-) TimerEvent: {}
+[31.433468] (-) TimerEvent: {}
+[31.534072] (-) TimerEvent: {}
+[31.634682] (-) TimerEvent: {}
+[31.735241] (-) TimerEvent: {}
+[31.836143] (-) TimerEvent: {}
+[31.936737] (-) TimerEvent: {}
+[32.037352] (-) TimerEvent: {}
+[32.138005] (-) TimerEvent: {}
+[32.238648] (-) TimerEvent: {}
+[32.339259] (-) TimerEvent: {}
+[32.439931] (-) TimerEvent: {}
+[32.540523] (-) TimerEvent: {}
+[32.641120] (-) TimerEvent: {}
+[32.741737] (-) TimerEvent: {}
+[32.842336] (-) TimerEvent: {}
+[32.942958] (-) TimerEvent: {}
+[33.043737] (-) TimerEvent: {}
+[33.144399] (-) TimerEvent: {}
+[33.245060] (-) TimerEvent: {}
+[33.345678] (-) TimerEvent: {}
+[33.446277] (-) TimerEvent: {}
+[33.546863] (-) TimerEvent: {}
+[33.647494] (-) TimerEvent: {}
+[33.748123] (-) TimerEvent: {}
+[33.848707] (-) TimerEvent: {}
+[33.949421] (-) TimerEvent: {}
+[34.050018] (-) TimerEvent: {}
+[34.150618] (-) TimerEvent: {}
+[34.251214] (-) TimerEvent: {}
+[34.351843] (-) TimerEvent: {}
+[34.452447] (-) TimerEvent: {}
+[34.553286] (-) TimerEvent: {}
+[34.653897] (-) TimerEvent: {}
+[34.754547] (-) TimerEvent: {}
+[34.855138] (-) TimerEvent: {}
+[34.955770] (-) TimerEvent: {}
+[35.056362] (-) TimerEvent: {}
+[35.156952] (-) TimerEvent: {}
+[35.257593] (-) TimerEvent: {}
+[35.358215] (-) TimerEvent: {}
+[35.458813] (-) TimerEvent: {}
+[35.560282] (-) TimerEvent: {}
+[35.661424] (-) TimerEvent: {}
+[35.762017] (-) TimerEvent: {}
+[35.862637] (-) TimerEvent: {}
+[35.963276] (-) TimerEvent: {}
+[36.063958] (-) TimerEvent: {}
+[36.164593] (-) TimerEvent: {}
+[36.265183] (-) TimerEvent: {}
+[36.365812] (-) TimerEvent: {}
+[36.466577] (-) TimerEvent: {}
+[36.567162] (-) TimerEvent: {}
+[36.668164] (-) TimerEvent: {}
+[36.768760] (-) TimerEvent: {}
+[36.869353] (-) TimerEvent: {}
+[36.969944] (-) TimerEvent: {}
+[37.070533] (-) TimerEvent: {}
+[37.171133] (-) TimerEvent: {}
+[37.271761] (-) TimerEvent: {}
+[37.372369] (-) TimerEvent: {}
+[37.472986] (-) TimerEvent: {}
+[37.573789] (-) TimerEvent: {}
+[37.674380] (-) TimerEvent: {}
+[37.774982] (-) TimerEvent: {}
+[37.875636] (-) TimerEvent: {}
+[37.976257] (-) TimerEvent: {}
+[38.076883] (-) TimerEvent: {}
+[38.177576] (-) TimerEvent: {}
+[38.278189] (-) TimerEvent: {}
+[38.378779] (-) TimerEvent: {}
+[38.479358] (-) TimerEvent: {}
+[38.579966] (-) TimerEvent: {}
+[38.680587] (-) TimerEvent: {}
+[38.781203] (-) TimerEvent: {}
+[38.881820] (-) TimerEvent: {}
+[38.982475] (-) TimerEvent: {}
+[39.083072] (-) TimerEvent: {}
+[39.180446] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22\x1b[m\x1b[K,\n'}
+[39.180912] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/yield_k.hpp:23\x1b[m\x1b[K,\n'}
+[39.181057] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14\x1b[m\x1b[K,\n'}
+[39.181179] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/spinlock.hpp:42\x1b[m\x1b[K,\n'}
+[39.181291] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25\x1b[m\x1b[K,\n'}
+[39.181400] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/shared_ptr.hpp:29\x1b[m\x1b[K,\n'}
+[39.181505] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/shared_ptr.hpp:17\x1b[m\x1b[K,\n'}
+[39.181607] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/date_time/microsec_time_clock.hpp:18\x1b[m\x1b[K,\n'}
+[39.181708] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/interprocess/detail/posix_time_types_wrk.hpp:31\x1b[m\x1b[K,\n'}
+[39.181807] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/interprocess/detail/os_thread_functions.hpp:36\x1b[m\x1b[K,\n'}
+[39.181904] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/interprocess/sync/file_lock.hpp:26\x1b[m\x1b[K,\n'}
+[39.182049] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.12/pcl/io/pcd_io.h:46\x1b[m\x1b[K,\n'}
+[39.182151] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/pcl_conversions/pcl_conversions/pcl_conversions.h:73\x1b[m\x1b[K,\n'}
+[39.182254] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/src/IMU_Processing.hpp:18\x1b[m\x1b[K,\n'}
+[39.182353] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[39.182452] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/bind.hpp:36:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.\x1b[m\x1b[K\xe2\x80\x99\n'}
+[39.182590] (fast_lio) StderrLine: {'line': b'   36 | \x1b[01;36m\x1b[KBOOST_PRAGMA_MESSAGE\x1b[m\x1b[K(\n'}
+[39.182693] (fast_lio) StderrLine: {'line': b'      | \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[39.183151] (-) TimerEvent: {}
+[39.283635] (-) TimerEvent: {}
+[39.384235] (-) TimerEvent: {}
+[39.484864] (-) TimerEvent: {}
+[39.585451] (-) TimerEvent: {}
+[39.686024] (-) TimerEvent: {}
+[39.786648] (-) TimerEvent: {}
+[39.887262] (-) TimerEvent: {}
+[39.987908] (-) TimerEvent: {}
+[40.088730] (-) TimerEvent: {}
+[40.189323] (-) TimerEvent: {}
+[40.289920] (-) TimerEvent: {}
+[40.390517] (-) TimerEvent: {}
+[40.491130] (-) TimerEvent: {}
+[40.591779] (-) TimerEvent: {}
+[40.692360] (-) TimerEvent: {}
+[40.792958] (-) TimerEvent: {}
+[40.893671] (-) TimerEvent: {}
+[40.994284] (-) TimerEvent: {}
+[41.094936] (-) TimerEvent: {}
+[41.195564] (-) TimerEvent: {}
+[41.296145] (-) TimerEvent: {}
+[41.396792] (-) TimerEvent: {}
+[41.497417] (-) TimerEvent: {}
+[41.598316] (-) TimerEvent: {}
+[41.698941] (-) TimerEvent: {}
+[41.799589] (-) TimerEvent: {}
+[41.900198] (-) TimerEvent: {}
+[42.000852] (-) TimerEvent: {}
+[42.101473] (-) TimerEvent: {}
+[42.202071] (-) TimerEvent: {}
+[42.302799] (-) TimerEvent: {}
+[42.404019] (-) TimerEvent: {}
+[42.504635] (-) TimerEvent: {}
+[42.605245] (-) TimerEvent: {}
+[42.705852] (-) TimerEvent: {}
+[42.806461] (-) TimerEvent: {}
+[42.907119] (-) TimerEvent: {}
+[43.007815] (-) TimerEvent: {}
+[43.108430] (-) TimerEvent: {}
+[43.209053] (-) TimerEvent: {}
+[43.309834] (-) TimerEvent: {}
+[43.410614] (-) TimerEvent: {}
+[43.511353] (-) TimerEvent: {}
+[43.612223] (-) TimerEvent: {}
+[43.712998] (-) TimerEvent: {}
+[43.813803] (-) TimerEvent: {}
+[43.914580] (-) TimerEvent: {}
+[44.015314] (-) TimerEvent: {}
+[44.116154] (-) TimerEvent: {}
+[44.217063] (-) TimerEvent: {}
+[44.317793] (-) TimerEvent: {}
+[44.418592] (-) TimerEvent: {}
+[44.519339] (-) TimerEvent: {}
+[44.620150] (-) TimerEvent: {}
+[44.720938] (-) TimerEvent: {}
+[44.821810] (-) TimerEvent: {}
+[44.922548] (-) TimerEvent: {}
+[45.023201] (-) TimerEvent: {}
+[45.123971] (-) TimerEvent: {}
+[45.224724] (-) TimerEvent: {}
+[45.325434] (-) TimerEvent: {}
+[45.426046] (-) TimerEvent: {}
+[45.526789] (-) TimerEvent: {}
+[45.627908] (-) TimerEvent: {}
+[45.728813] (-) TimerEvent: {}
+[45.829568] (-) TimerEvent: {}
+[45.930318] (-) TimerEvent: {}
+[46.031101] (-) TimerEvent: {}
+[46.132144] (-) TimerEvent: {}
+[46.233115] (-) TimerEvent: {}
+[46.333915] (-) TimerEvent: {}
+[46.434722] (-) TimerEvent: {}
+[46.535553] (-) TimerEvent: {}
+[46.636284] (-) TimerEvent: {}
+[46.737343] (-) TimerEvent: {}
+[46.838164] (-) TimerEvent: {}
+[46.938945] (-) TimerEvent: {}
+[47.039740] (-) TimerEvent: {}
+[47.140512] (-) TimerEvent: {}
+[47.241273] (-) TimerEvent: {}
+[47.342047] (-) TimerEvent: {}
+[47.442824] (-) TimerEvent: {}
+[47.543580] (-) TimerEvent: {}
+[47.644366] (-) TimerEvent: {}
+[47.745177] (-) TimerEvent: {}
+[47.845957] (-) TimerEvent: {}
+[47.946683] (-) TimerEvent: {}
+[48.047547] (-) TimerEvent: {}
+[48.148302] (-) TimerEvent: {}
+[48.249006] (-) TimerEvent: {}
+[48.349677] (-) TimerEvent: {}
+[48.450424] (-) TimerEvent: {}
+[48.551163] (-) TimerEvent: {}
+[48.651927] (-) TimerEvent: {}
+[48.752684] (-) TimerEvent: {}
+[48.853429] (-) TimerEvent: {}
+[48.954146] (-) TimerEvent: {}
+[49.054756] (-) TimerEvent: {}
+[49.155524] (-) TimerEvent: {}
+[49.256260] (-) TimerEvent: {}
+[49.357016] (-) TimerEvent: {}
+[49.457756] (-) TimerEvent: {}
+[49.558496] (-) TimerEvent: {}
+[49.659281] (-) TimerEvent: {}
+[49.760048] (-) TimerEvent: {}
+[49.860786] (-) TimerEvent: {}
+[49.961522] (-) TimerEvent: {}
+[50.062266] (-) TimerEvent: {}
+[50.163054] (-) TimerEvent: {}
+[50.264123] (-) TimerEvent: {}
+[50.365514] (-) TimerEvent: {}
+[50.466249] (-) TimerEvent: {}
+[50.567038] (-) TimerEvent: {}
+[50.667916] (-) TimerEvent: {}
+[50.768662] (-) TimerEvent: {}
+[50.869400] (-) TimerEvent: {}
+[50.970171] (-) TimerEvent: {}
+[51.071141] (-) TimerEvent: {}
+[51.171962] (-) TimerEvent: {}
+[51.272744] (-) TimerEvent: {}
+[51.373493] (-) TimerEvent: {}
+[51.474231] (-) TimerEvent: {}
+[51.574993] (-) TimerEvent: {}
+[51.675836] (-) TimerEvent: {}
+[51.761677] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/SOn.hpp:83\x1b[m\x1b[K,\n'}
+[51.762311] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/esekfom.hpp:49\x1b[m\x1b[K,\n'}
+[51.762668] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/use-ikfom.hpp:4\x1b[m\x1b[K,\n'}
+[51.762926] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/src/IMU_Processing.hpp:22\x1b[m\x1b[K,\n'}
+[51.763164] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[51.763389] (fast_lio) StderrLine: {'line': b'/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/../src/mtkmath.hpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kstd::pair<_FIter, _FIter> MTK::cos_sinc_sqrt(const scalar&) [with scalar = double]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[51.763679] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/../src/mtkmath.hpp:252:52:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kscalar MTK::exp(MTK::vectview<scalar, dim>, MTK::vectview<const scalar, dim>, const scalar&) [with scalar = double; int n = 3]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[51.763917] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/S2.hpp:140:32:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kvoid MTK::S2<_scalar, den, num, S2_typ>::boxplus(MTK::vectview<const _scalar, 2>, MTK::S2<_scalar, den, num, S2_typ>::scalar) [with _scalar = double; int den = 98090; int num = 10000; int S2_typ = 1; MTK::S2<_scalar, den, num, S2_typ>::scalar = double]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[51.764196] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/use-ikfom.hpp:12:1:\x1b[m\x1b[K   required from here\n'}
+[51.764416] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/../src/mtkmath.hpp:143:27:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kparameter passing for argument of type \xe2\x80\x98\x1b[01m\x1b[Kstd::pair<double, double>\x1b[m\x1b[K\xe2\x80\x99 when C++17 is enabled changed to match C++14 \x1b]8;;https://gcc.gnu.org/gcc-10/changes.html#empty_base\x07in GCC 10.1\x1b]8;;\x07\n'}
+[51.764642] (fast_lio) StderrLine: {'line': b'  143 | std::pair<scalar, scalar> \x1b[01;36m\x1b[Kcos_sinc_sqrt\x1b[m\x1b[K(const scalar &x2){\n'}
+[51.764854] (fast_lio) StderrLine: {'line': b'      |                           \x1b[01;36m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[51.775998] (-) TimerEvent: {}
+[51.876715] (-) TimerEvent: {}
+[51.977458] (-) TimerEvent: {}
+[52.078187] (-) TimerEvent: {}
+[52.178966] (-) TimerEvent: {}
+[52.279732] (-) TimerEvent: {}
+[52.380474] (-) TimerEvent: {}
+[52.481202] (-) TimerEvent: {}
+[52.581936] (-) TimerEvent: {}
+[52.682685] (-) TimerEvent: {}
+[52.783462] (-) TimerEvent: {}
+[52.884181] (-) TimerEvent: {}
+[52.984922] (-) TimerEvent: {}
+[53.085526] (-) TimerEvent: {}
+[53.186253] (-) TimerEvent: {}
+[53.286988] (-) TimerEvent: {}
+[53.387756] (-) TimerEvent: {}
+[53.488501] (-) TimerEvent: {}
+[53.589238] (-) TimerEvent: {}
+[53.689940] (-) TimerEvent: {}
+[53.790554] (-) TimerEvent: {}
+[53.891294] (-) TimerEvent: {}
+[53.992054] (-) TimerEvent: {}
+[54.092775] (-) TimerEvent: {}
+[54.193533] (-) TimerEvent: {}
+[54.294263] (-) TimerEvent: {}
+[54.395027] (-) TimerEvent: {}
+[54.495812] (-) TimerEvent: {}
+[54.596540] (-) TimerEvent: {}
+[54.697240] (-) TimerEvent: {}
+[54.797968] (-) TimerEvent: {}
+[54.898705] (-) TimerEvent: {}
+[54.999464] (-) TimerEvent: {}
+[55.100481] (-) TimerEvent: {}
+[55.201226] (-) TimerEvent: {}
+[55.301963] (-) TimerEvent: {}
+[55.402689] (-) TimerEvent: {}
+[55.503480] (-) TimerEvent: {}
+[55.604214] (-) TimerEvent: {}
+[55.704915] (-) TimerEvent: {}
+[55.805514] (-) TimerEvent: {}
+[55.906246] (-) TimerEvent: {}
+[56.006957] (-) TimerEvent: {}
+[56.107748] (-) TimerEvent: {}
+[56.208490] (-) TimerEvent: {}
+[56.309278] (-) TimerEvent: {}
+[56.409967] (-) TimerEvent: {}
+[56.510598] (-) TimerEvent: {}
+[56.611317] (-) TimerEvent: {}
+[56.712069] (-) TimerEvent: {}
+[56.812833] (-) TimerEvent: {}
+[56.913566] (-) TimerEvent: {}
+[57.014287] (-) TimerEvent: {}
+[57.115006] (-) TimerEvent: {}
+[57.215760] (-) TimerEvent: {}
+[57.316476] (-) TimerEvent: {}
+[57.417209] (-) TimerEvent: {}
+[57.517930] (-) TimerEvent: {}
+[57.618653] (-) TimerEvent: {}
+[57.719387] (-) TimerEvent: {}
+[57.820161] (-) TimerEvent: {}
+[57.920898] (-) TimerEvent: {}
+[58.021617] (-) TimerEvent: {}
+[58.122332] (-) TimerEvent: {}
+[58.223054] (-) TimerEvent: {}
+[58.323807] (-) TimerEvent: {}
+[58.424534] (-) TimerEvent: {}
+[58.525268] (-) TimerEvent: {}
+[58.625997] (-) TimerEvent: {}
+[58.726704] (-) TimerEvent: {}
+[58.827459] (-) TimerEvent: {}
+[58.928199] (-) TimerEvent: {}
+[59.028933] (-) TimerEvent: {}
+[59.129672] (-) TimerEvent: {}
+[59.230405] (-) TimerEvent: {}
+[59.331127] (-) TimerEvent: {}
+[59.431878] (-) TimerEvent: {}
+[59.532616] (-) TimerEvent: {}
+[59.633332] (-) TimerEvent: {}
+[59.734054] (-) TimerEvent: {}
+[59.834783] (-) TimerEvent: {}
+[59.935566] (-) TimerEvent: {}
+[60.036300] (-) TimerEvent: {}
+[60.137030] (-) TimerEvent: {}
+[60.237742] (-) TimerEvent: {}
+[60.338534] (-) TimerEvent: {}
+[60.439260] (-) TimerEvent: {}
+[60.540055] (-) TimerEvent: {}
+[60.640818] (-) TimerEvent: {}
+[60.741558] (-) TimerEvent: {}
+[60.842296] (-) TimerEvent: {}
+[60.943044] (-) TimerEvent: {}
+[61.043841] (-) TimerEvent: {}
+[61.144563] (-) TimerEvent: {}
+[61.245191] (-) TimerEvent: {}
+[61.346079] (-) TimerEvent: {}
+[61.446829] (-) TimerEvent: {}
+[61.547553] (-) TimerEvent: {}
+[61.648301] (-) TimerEvent: {}
+[61.749033] (-) TimerEvent: {}
+[61.849761] (-) TimerEvent: {}
+[61.950371] (-) TimerEvent: {}
+[62.051109] (-) TimerEvent: {}
+[62.151883] (-) TimerEvent: {}
+[62.252640] (-) TimerEvent: {}
+[62.353388] (-) TimerEvent: {}
+[62.454129] (-) TimerEvent: {}
+[62.554969] (-) TimerEvent: {}
+[62.655827] (-) TimerEvent: {}
+[62.756575] (-) TimerEvent: {}
+[62.857293] (-) TimerEvent: {}
+[62.958066] (-) TimerEvent: {}
+[63.058805] (-) TimerEvent: {}
+[63.159563] (-) TimerEvent: {}
+[63.260147] (-) TimerEvent: {}
+[63.360719] (-) TimerEvent: {}
+[63.461294] (-) TimerEvent: {}
+[63.561881] (-) TimerEvent: {}
+[63.662488] (-) TimerEvent: {}
+[63.763128] (-) TimerEvent: {}
+[63.863883] (-) TimerEvent: {}
+[63.964495] (-) TimerEvent: {}
+[64.065086] (-) TimerEvent: {}
+[64.165675] (-) TimerEvent: {}
+[64.266259] (-) TimerEvent: {}
+[64.366838] (-) TimerEvent: {}
+[64.467470] (-) TimerEvent: {}
+[64.568074] (-) TimerEvent: {}
+[64.668657] (-) TimerEvent: {}
+[64.769253] (-) TimerEvent: {}
+[64.869851] (-) TimerEvent: {}
+[64.970450] (-) TimerEvent: {}
+[65.071076] (-) TimerEvent: {}
+[65.171702] (-) TimerEvent: {}
+[65.272279] (-) TimerEvent: {}
+[65.372854] (-) TimerEvent: {}
+[65.473473] (-) TimerEvent: {}
+[65.574060] (-) TimerEvent: {}
+[65.674633] (-) TimerEvent: {}
+[65.775220] (-) TimerEvent: {}
+[65.875817] (-) TimerEvent: {}
+[65.976400] (-) TimerEvent: {}
+[66.077002] (-) TimerEvent: {}
+[66.177619] (-) TimerEvent: {}
+[66.278213] (-) TimerEvent: {}
+[66.378781] (-) TimerEvent: {}
+[66.479354] (-) TimerEvent: {}
+[66.579951] (-) TimerEvent: {}
+[66.680511] (-) TimerEvent: {}
+[66.781157] (-) TimerEvent: {}
+[66.881747] (-) TimerEvent: {}
+[66.982324] (-) TimerEvent: {}
+[67.082920] (-) TimerEvent: {}
+[67.183514] (-) TimerEvent: {}
+[67.284101] (-) TimerEvent: {}
+[67.384687] (-) TimerEvent: {}
+[67.485271] (-) TimerEvent: {}
+[67.585855] (-) TimerEvent: {}
+[67.686465] (-) TimerEvent: {}
+[67.787077] (-) TimerEvent: {}
+[67.887709] (-) TimerEvent: {}
+[67.988290] (-) TimerEvent: {}
+[68.088885] (-) TimerEvent: {}
+[68.189467] (-) TimerEvent: {}
+[68.290051] (-) TimerEvent: {}
+[68.390659] (-) TimerEvent: {}
+[68.491246] (-) TimerEvent: {}
+[68.591869] (-) TimerEvent: {}
+[68.692475] (-) TimerEvent: {}
+[68.793213] (-) TimerEvent: {}
+[68.893837] (-) TimerEvent: {}
+[68.994446] (-) TimerEvent: {}
+[69.095057] (-) TimerEvent: {}
+[69.195690] (-) TimerEvent: {}
+[69.296308] (-) TimerEvent: {}
+[69.396901] (-) TimerEvent: {}
+[69.497509] (-) TimerEvent: {}
+[69.598165] (-) TimerEvent: {}
+[69.698771] (-) TimerEvent: {}
+[69.799370] (-) TimerEvent: {}
+[69.899985] (-) TimerEvent: {}
+[70.000590] (-) TimerEvent: {}
+[70.101210] (-) TimerEvent: {}
+[70.201857] (-) TimerEvent: {}
+[70.302476] (-) TimerEvent: {}
+[70.403177] (-) TimerEvent: {}
+[70.503823] (-) TimerEvent: {}
+[70.604413] (-) TimerEvent: {}
+[70.705016] (-) TimerEvent: {}
+[70.805625] (-) TimerEvent: {}
+[70.906212] (-) TimerEvent: {}
+[71.006844] (-) TimerEvent: {}
+[71.107443] (-) TimerEvent: {}
+[71.207989] (-) TimerEvent: {}
+[71.308516] (-) TimerEvent: {}
+[71.409073] (-) TimerEvent: {}
+[71.509628] (-) TimerEvent: {}
+[71.610187] (-) TimerEvent: {}
+[71.710779] (-) TimerEvent: {}
+[71.811352] (-) TimerEvent: {}
+[71.911940] (-) TimerEvent: {}
+[72.012551] (-) TimerEvent: {}
+[72.113170] (-) TimerEvent: {}
+[72.213787] (-) TimerEvent: {}
+[72.314389] (-) TimerEvent: {}
+[72.415012] (-) TimerEvent: {}
+[72.515627] (-) TimerEvent: {}
+[72.616214] (-) TimerEvent: {}
+[72.716814] (-) TimerEvent: {}
+[72.817402] (-) TimerEvent: {}
+[72.918023] (-) TimerEvent: {}
+[73.018650] (-) TimerEvent: {}
+[73.119242] (-) TimerEvent: {}
+[73.219901] (-) TimerEvent: {}
+[73.320523] (-) TimerEvent: {}
+[73.421136] (-) TimerEvent: {}
+[73.521772] (-) TimerEvent: {}
+[73.622404] (-) TimerEvent: {}
+[73.723011] (-) TimerEvent: {}
+[73.823635] (-) TimerEvent: {}
+[73.924232] (-) TimerEvent: {}
+[74.024839] (-) TimerEvent: {}
+[74.125451] (-) TimerEvent: {}
+[74.226068] (-) TimerEvent: {}
+[74.326695] (-) TimerEvent: {}
+[74.427281] (-) TimerEvent: {}
+[74.527898] (-) TimerEvent: {}
+[74.628487] (-) TimerEvent: {}
+[74.729080] (-) TimerEvent: {}
+[74.829649] (-) TimerEvent: {}
+[74.930234] (-) TimerEvent: {}
+[75.030814] (-) TimerEvent: {}
+[75.131453] (-) TimerEvent: {}
+[75.232052] (-) TimerEvent: {}
+[75.332628] (-) TimerEvent: {}
+[75.433211] (-) TimerEvent: {}
+[75.533847] (-) TimerEvent: {}
+[75.634398] (-) TimerEvent: {}
+[75.734930] (-) TimerEvent: {}
+[75.835530] (-) TimerEvent: {}
+[75.936146] (-) TimerEvent: {}
+[76.036747] (-) TimerEvent: {}
+[76.137336] (-) TimerEvent: {}
+[76.237973] (-) TimerEvent: {}
+[76.338596] (-) TimerEvent: {}
+[76.439226] (-) TimerEvent: {}
+[76.539862] (-) TimerEvent: {}
+[76.640453] (-) TimerEvent: {}
+[76.741069] (-) TimerEvent: {}
+[76.841662] (-) TimerEvent: {}
+[76.942246] (-) TimerEvent: {}
+[77.042838] (-) TimerEvent: {}
+[77.143458] (-) TimerEvent: {}
+[77.244035] (-) TimerEvent: {}
+[77.344636] (-) TimerEvent: {}
+[77.445234] (-) TimerEvent: {}
+[77.545808] (-) TimerEvent: {}
+[77.646424] (-) TimerEvent: {}
+[77.747044] (-) TimerEvent: {}
+[77.847711] (-) TimerEvent: {}
+[77.948561] (-) TimerEvent: {}
+[78.049183] (-) TimerEvent: {}
+[78.149805] (-) TimerEvent: {}
+[78.250440] (-) TimerEvent: {}
+[78.351112] (-) TimerEvent: {}
+[78.451764] (-) TimerEvent: {}
+[78.552386] (-) TimerEvent: {}
+[78.652982] (-) TimerEvent: {}
+[78.753593] (-) TimerEvent: {}
+[78.854186] (-) TimerEvent: {}
+[78.954795] (-) TimerEvent: {}
+[79.055431] (-) TimerEvent: {}
+[79.156039] (-) TimerEvent: {}
+[79.256640] (-) TimerEvent: {}
+[79.357231] (-) TimerEvent: {}
+[79.457824] (-) TimerEvent: {}
+[79.558455] (-) TimerEvent: {}
+[79.659037] (-) TimerEvent: {}
+[79.759645] (-) TimerEvent: {}
+[79.860254] (-) TimerEvent: {}
+[79.960860] (-) TimerEvent: {}
+[80.061476] (-) TimerEvent: {}
+[80.162077] (-) TimerEvent: {}
+[80.262706] (-) TimerEvent: {}
+[80.363289] (-) TimerEvent: {}
+[80.463917] (-) TimerEvent: {}
+[80.564495] (-) TimerEvent: {}
+[80.665074] (-) TimerEvent: {}
+[80.765656] (-) TimerEvent: {}
+[80.866244] (-) TimerEvent: {}
+[80.966847] (-) TimerEvent: {}
+[81.067532] (-) TimerEvent: {}
+[81.168320] (-) TimerEvent: {}
+[81.268921] (-) TimerEvent: {}
+[81.369506] (-) TimerEvent: {}
+[81.470144] (-) TimerEvent: {}
+[81.570746] (-) TimerEvent: {}
+[81.671349] (-) TimerEvent: {}
+[81.771963] (-) TimerEvent: {}
+[81.872554] (-) TimerEvent: {}
+[81.973130] (-) TimerEvent: {}
+[82.073690] (-) TimerEvent: {}
+[82.174270] (-) TimerEvent: {}
+[82.274856] (-) TimerEvent: {}
+[82.375492] (-) TimerEvent: {}
+[82.476103] (-) TimerEvent: {}
+[82.576720] (-) TimerEvent: {}
+[82.677374] (-) TimerEvent: {}
+[82.777989] (-) TimerEvent: {}
+[82.878893] (-) TimerEvent: {}
+[82.979557] (-) TimerEvent: {}
+[83.080184] (-) TimerEvent: {}
+[83.180807] (-) TimerEvent: {}
+[83.281376] (-) TimerEvent: {}
+[83.381953] (-) TimerEvent: {}
+[83.482546] (-) TimerEvent: {}
+[83.583121] (-) TimerEvent: {}
+[83.683711] (-) TimerEvent: {}
+[83.784274] (-) TimerEvent: {}
+[83.884848] (-) TimerEvent: {}
+[83.985412] (-) TimerEvent: {}
+[84.085990] (-) TimerEvent: {}
+[84.186593] (-) TimerEvent: {}
+[84.287200] (-) TimerEvent: {}
+[84.388043] (-) TimerEvent: {}
+[84.488792] (-) TimerEvent: {}
+[84.589523] (-) TimerEvent: {}
+[84.690268] (-) TimerEvent: {}
+[84.790986] (-) TimerEvent: {}
+[84.891798] (-) TimerEvent: {}
+[84.992857] (-) TimerEvent: {}
+[85.093610] (-) TimerEvent: {}
+[85.194322] (-) TimerEvent: {}
+[85.295013] (-) TimerEvent: {}
+[85.395582] (-) TimerEvent: {}
+[85.496279] (-) TimerEvent: {}
+[85.596869] (-) TimerEvent: {}
+[85.697629] (-) TimerEvent: {}
+[85.798374] (-) TimerEvent: {}
+[85.899121] (-) TimerEvent: {}
+[85.999923] (-) TimerEvent: {}
+[86.100675] (-) TimerEvent: {}
+[86.201404] (-) TimerEvent: {}
+[86.302026] (-) TimerEvent: {}
+[86.402791] (-) TimerEvent: {}
+[86.503578] (-) TimerEvent: {}
+[86.604314] (-) TimerEvent: {}
+[86.705061] (-) TimerEvent: {}
+[86.805786] (-) TimerEvent: {}
+[86.906501] (-) TimerEvent: {}
+[87.007184] (-) TimerEvent: {}
+[87.107931] (-) TimerEvent: {}
+[87.208535] (-) TimerEvent: {}
+[87.309272] (-) TimerEvent: {}
+[87.410096] (-) TimerEvent: {}
+[87.510829] (-) TimerEvent: {}
+[87.611613] (-) TimerEvent: {}
+[87.712389] (-) TimerEvent: {}
+[87.813170] (-) TimerEvent: {}
+[87.913943] (-) TimerEvent: {}
+[88.014657] (-) TimerEvent: {}
+[88.115459] (-) TimerEvent: {}
+[88.216207] (-) TimerEvent: {}
+[88.316801] (-) TimerEvent: {}
+[88.417531] (-) TimerEvent: {}
+[88.518224] (-) TimerEvent: {}
+[88.618958] (-) TimerEvent: {}
+[88.719729] (-) TimerEvent: {}
+[88.820471] (-) TimerEvent: {}
+[88.921311] (-) TimerEvent: {}
+[89.022002] (-) TimerEvent: {}
+[89.122720] (-) TimerEvent: {}
+[89.223530] (-) TimerEvent: {}
+[89.324350] (-) TimerEvent: {}
+[89.425085] (-) TimerEvent: {}
+[89.525790] (-) TimerEvent: {}
+[89.626495] (-) TimerEvent: {}
+[89.727745] (-) TimerEvent: {}
+[89.828553] (-) TimerEvent: {}
+[89.929726] (-) TimerEvent: {}
+[90.030454] (-) TimerEvent: {}
+[90.131186] (-) TimerEvent: {}
+[90.231927] (-) TimerEvent: {}
+[90.332703] (-) TimerEvent: {}
+[90.433776] (-) TimerEvent: {}
+[90.534591] (-) TimerEvent: {}
+[90.635355] (-) TimerEvent: {}
+[90.736149] (-) TimerEvent: {}
+[90.836837] (-) TimerEvent: {}
+[90.937582] (-) TimerEvent: {}
+[91.038249] (-) TimerEvent: {}
+[91.139014] (-) TimerEvent: {}
+[91.239742] (-) TimerEvent: {}
+[91.340486] (-) TimerEvent: {}
+[91.441261] (-) TimerEvent: {}
+[91.542025] (-) TimerEvent: {}
+[91.642745] (-) TimerEvent: {}
+[91.743502] (-) TimerEvent: {}
+[91.844243] (-) TimerEvent: {}
+[91.944969] (-) TimerEvent: {}
+[92.045690] (-) TimerEvent: {}
+[92.146426] (-) TimerEvent: {}
+[92.247139] (-) TimerEvent: {}
+[92.347916] (-) TimerEvent: {}
+[92.448653] (-) TimerEvent: {}
+[92.549395] (-) TimerEvent: {}
+[92.650106] (-) TimerEvent: {}
+[92.750848] (-) TimerEvent: {}
+[92.851549] (-) TimerEvent: {}
+[92.952275] (-) TimerEvent: {}
+[93.053093] (-) TimerEvent: {}
+[93.153848] (-) TimerEvent: {}
+[93.254624] (-) TimerEvent: {}
+[93.355318] (-) TimerEvent: {}
+[93.456050] (-) TimerEvent: {}
+[93.556768] (-) TimerEvent: {}
+[93.657500] (-) TimerEvent: {}
+[93.758175] (-) TimerEvent: {}
+[93.859053] (-) TimerEvent: {}
+[93.959800] (-) TimerEvent: {}
+[94.060561] (-) TimerEvent: {}
+[94.161339] (-) TimerEvent: {}
+[94.262066] (-) TimerEvent: {}
+[94.363087] (-) TimerEvent: {}
+[94.463913] (-) TimerEvent: {}
+[94.564683] (-) TimerEvent: {}
+[94.665474] (-) TimerEvent: {}
+[94.766252] (-) TimerEvent: {}
+[94.867033] (-) TimerEvent: {}
+[94.967790] (-) TimerEvent: {}
+[95.068671] (-) TimerEvent: {}
+[95.169410] (-) TimerEvent: {}
+[95.270135] (-) TimerEvent: {}
+[95.370850] (-) TimerEvent: {}
+[95.471581] (-) TimerEvent: {}
+[95.572306] (-) TimerEvent: {}
+[95.673065] (-) TimerEvent: {}
+[95.773691] (-) TimerEvent: {}
+[95.874471] (-) TimerEvent: {}
+[95.975231] (-) TimerEvent: {}
+[96.076046] (-) TimerEvent: {}
+[96.176813] (-) TimerEvent: {}
+[96.277561] (-) TimerEvent: {}
+[96.378604] (-) TimerEvent: {}
+[96.479471] (-) TimerEvent: {}
+[96.580245] (-) TimerEvent: {}
+[96.681007] (-) TimerEvent: {}
+[96.781730] (-) TimerEvent: {}
+[96.882506] (-) TimerEvent: {}
+[96.983333] (-) TimerEvent: {}
+[97.084173] (-) TimerEvent: {}
+[97.184948] (-) TimerEvent: {}
+[97.285721] (-) TimerEvent: {}
+[97.386504] (-) TimerEvent: {}
+[97.487269] (-) TimerEvent: {}
+[97.588005] (-) TimerEvent: {}
+[97.688727] (-) TimerEvent: {}
+[97.789382] (-) TimerEvent: {}
+[97.890169] (-) TimerEvent: {}
+[97.990894] (-) TimerEvent: {}
+[98.091650] (-) TimerEvent: {}
+[98.192383] (-) TimerEvent: {}
+[98.293122] (-) TimerEvent: {}
+[98.393835] (-) TimerEvent: {}
+[98.494478] (-) TimerEvent: {}
+[98.595215] (-) TimerEvent: {}
+[98.695970] (-) TimerEvent: {}
+[98.796684] (-) TimerEvent: {}
+[98.897403] (-) TimerEvent: {}
+[98.998137] (-) TimerEvent: {}
+[99.098853] (-) TimerEvent: {}
+[99.199551] (-) TimerEvent: {}
+[99.300270] (-) TimerEvent: {}
+[99.400995] (-) TimerEvent: {}
+[99.501726] (-) TimerEvent: {}
+[99.602489] (-) TimerEvent: {}
+[99.703302] (-) TimerEvent: {}
+[99.804120] (-) TimerEvent: {}
+[99.904858] (-) TimerEvent: {}
+[100.005609] (-) TimerEvent: {}
+[100.106348] (-) TimerEvent: {}
+[100.207081] (-) TimerEvent: {}
+[100.307828] (-) TimerEvent: {}
+[100.408463] (-) TimerEvent: {}
+[100.509632] (-) TimerEvent: {}
+[100.610476] (-) TimerEvent: {}
+[100.711236] (-) TimerEvent: {}
+[100.811981] (-) TimerEvent: {}
+[100.913174] (-) TimerEvent: {}
+[101.013890] (-) TimerEvent: {}
+[101.114660] (-) TimerEvent: {}
+[101.215982] (-) TimerEvent: {}
+[101.316826] (-) TimerEvent: {}
+[101.417595] (-) TimerEvent: {}
+[101.518382] (-) TimerEvent: {}
+[101.619137] (-) TimerEvent: {}
+[101.719875] (-) TimerEvent: {}
+[101.821121] (-) TimerEvent: {}
+[101.921893] (-) TimerEvent: {}
+[102.022662] (-) TimerEvent: {}
+[102.123434] (-) TimerEvent: {}
+[102.224146] (-) TimerEvent: {}
+[102.324875] (-) TimerEvent: {}
+[102.425583] (-) TimerEvent: {}
+[102.526186] (-) TimerEvent: {}
+[102.626907] (-) TimerEvent: {}
+[102.727671] (-) TimerEvent: {}
+[102.828411] (-) TimerEvent: {}
+[102.929129] (-) TimerEvent: {}
+[103.029871] (-) TimerEvent: {}
+[103.130569] (-) TimerEvent: {}
+[103.231149] (-) TimerEvent: {}
+[103.331930] (-) TimerEvent: {}
+[103.432650] (-) TimerEvent: {}
+[103.533372] (-) TimerEvent: {}
+[103.634105] (-) TimerEvent: {}
+[103.734818] (-) TimerEvent: {}
+[103.835560] (-) TimerEvent: {}
+[103.936311] (-) TimerEvent: {}
+[104.037031] (-) TimerEvent: {}
+[104.137748] (-) TimerEvent: {}
+[104.238492] (-) TimerEvent: {}
+[104.339230] (-) TimerEvent: {}
+[104.439974] (-) TimerEvent: {}
+[104.540669] (-) TimerEvent: {}
+[104.641392] (-) TimerEvent: {}
+[104.742100] (-) TimerEvent: {}
+[104.842828] (-) TimerEvent: {}
+[104.943551] (-) TimerEvent: {}
+[105.044267] (-) TimerEvent: {}
+[105.144985] (-) TimerEvent: {}
+[105.245609] (-) TimerEvent: {}
+[105.346364] (-) TimerEvent: {}
+[105.447118] (-) TimerEvent: {}
+[105.547866] (-) TimerEvent: {}
+[105.648480] (-) TimerEvent: {}
+[105.749198] (-) TimerEvent: {}
+[105.849869] (-) TimerEvent: {}
+[105.950495] (-) TimerEvent: {}
+[106.051221] (-) TimerEvent: {}
+[106.151967] (-) TimerEvent: {}
+[106.252690] (-) TimerEvent: {}
+[106.353417] (-) TimerEvent: {}
+[106.454166] (-) TimerEvent: {}
+[106.554897] (-) TimerEvent: {}
+[106.655658] (-) TimerEvent: {}
+[106.756376] (-) TimerEvent: {}
+[106.857057] (-) TimerEvent: {}
+[106.957797] (-) TimerEvent: {}
+[107.058526] (-) TimerEvent: {}
+[107.159252] (-) TimerEvent: {}
+[107.260013] (-) TimerEvent: {}
+[107.360752] (-) TimerEvent: {}
+[107.461467] (-) TimerEvent: {}
+[107.562173] (-) TimerEvent: {}
+[107.662891] (-) TimerEvent: {}
+[107.763644] (-) TimerEvent: {}
+[107.864366] (-) TimerEvent: {}
+[107.964952] (-) TimerEvent: {}
+[108.065675] (-) TimerEvent: {}
+[108.166382] (-) TimerEvent: {}
+[108.267090] (-) TimerEvent: {}
+[108.367898] (-) TimerEvent: {}
+[108.468496] (-) TimerEvent: {}
+[108.569243] (-) TimerEvent: {}
+[108.669871] (-) TimerEvent: {}
+[108.770622] (-) TimerEvent: {}
+[108.871366] (-) TimerEvent: {}
+[108.972139] (-) TimerEvent: {}
+[109.072901] (-) TimerEvent: {}
+[109.173616] (-) TimerEvent: {}
+[109.274407] (-) TimerEvent: {}
+[109.374993] (-) TimerEvent: {}
+[109.475751] (-) TimerEvent: {}
+[109.576459] (-) TimerEvent: {}
+[109.677172] (-) TimerEvent: {}
+[109.777908] (-) TimerEvent: {}
+[109.878651] (-) TimerEvent: {}
+[109.979431] (-) TimerEvent: {}
+[110.080152] (-) TimerEvent: {}
+[110.180866] (-) TimerEvent: {}
+[110.281579] (-) TimerEvent: {}
+[110.382310] (-) TimerEvent: {}
+[110.483026] (-) TimerEvent: {}
+[110.583808] (-) TimerEvent: {}
+[110.684548] (-) TimerEvent: {}
+[110.785284] (-) TimerEvent: {}
+[110.886018] (-) TimerEvent: {}
+[110.986732] (-) TimerEvent: {}
+[111.087502] (-) TimerEvent: {}
+[111.188261] (-) TimerEvent: {}
+[111.288950] (-) TimerEvent: {}
+[111.389570] (-) TimerEvent: {}
+[111.490325] (-) TimerEvent: {}
+[111.591059] (-) TimerEvent: {}
+[111.691805] (-) TimerEvent: {}
+[111.792552] (-) TimerEvent: {}
+[111.893295] (-) TimerEvent: {}
+[111.994007] (-) TimerEvent: {}
+[112.094629] (-) TimerEvent: {}
+[112.195385] (-) TimerEvent: {}
+[112.296166] (-) TimerEvent: {}
+[112.396912] (-) TimerEvent: {}
+[112.497646] (-) TimerEvent: {}
+[112.598374] (-) TimerEvent: {}
+[112.699101] (-) TimerEvent: {}
+[112.799886] (-) TimerEvent: {}
+[112.900632] (-) TimerEvent: {}
+[113.001366] (-) TimerEvent: {}
+[113.102092] (-) TimerEvent: {}
+[113.202828] (-) TimerEvent: {}
+[113.303570] (-) TimerEvent: {}
+[113.404294] (-) TimerEvent: {}
+[113.505004] (-) TimerEvent: {}
+[113.605665] (-) TimerEvent: {}
+[113.706372] (-) TimerEvent: {}
+[113.807085] (-) TimerEvent: {}
+[113.907854] (-) TimerEvent: {}
+[114.008603] (-) TimerEvent: {}
+[114.109374] (-) TimerEvent: {}
+[114.210096] (-) TimerEvent: {}
+[114.310808] (-) TimerEvent: {}
+[114.411546] (-) TimerEvent: {}
+[114.512249] (-) TimerEvent: {}
+[114.612961] (-) TimerEvent: {}
+[114.713632] (-) TimerEvent: {}
+[114.814222] (-) TimerEvent: {}
+[114.914944] (-) TimerEvent: {}
+[115.015705] (-) TimerEvent: {}
+[115.116447] (-) TimerEvent: {}
+[115.217175] (-) TimerEvent: {}
+[115.317905] (-) TimerEvent: {}
+[115.418834] (-) TimerEvent: {}
+[115.519477] (-) TimerEvent: {}
+[115.620199] (-) TimerEvent: {}
+[115.720915] (-) TimerEvent: {}
+[115.821634] (-) TimerEvent: {}
+[115.922367] (-) TimerEvent: {}
+[116.023087] (-) TimerEvent: {}
+[116.123949] (-) TimerEvent: {}
+[116.224745] (-) TimerEvent: {}
+[116.325525] (-) TimerEvent: {}
+[116.426281] (-) TimerEvent: {}
+[116.526999] (-) TimerEvent: {}
+[116.627801] (-) TimerEvent: {}
+[116.728565] (-) TimerEvent: {}
+[116.829306] (-) TimerEvent: {}
+[116.930051] (-) TimerEvent: {}
+[117.030762] (-) TimerEvent: {}
+[117.131515] (-) TimerEvent: {}
+[117.232282] (-) TimerEvent: {}
+[117.332993] (-) TimerEvent: {}
+[117.434061] (-) TimerEvent: {}
+[117.534647] (-) TimerEvent: {}
+[117.635351] (-) TimerEvent: {}
+[117.736106] (-) TimerEvent: {}
+[117.836829] (-) TimerEvent: {}
+[117.937573] (-) TimerEvent: {}
+[118.038338] (-) TimerEvent: {}
+[118.139059] (-) TimerEvent: {}
+[118.239664] (-) TimerEvent: {}
+[118.340328] (-) TimerEvent: {}
+[118.441022] (-) TimerEvent: {}
+[118.541724] (-) TimerEvent: {}
+[118.642537] (-) TimerEvent: {}
+[118.743367] (-) TimerEvent: {}
+[118.844132] (-) TimerEvent: {}
+[118.944844] (-) TimerEvent: {}
+[119.045565] (-) TimerEvent: {}
+[119.146277] (-) TimerEvent: {}
+[119.246995] (-) TimerEvent: {}
+[119.347762] (-) TimerEvent: {}
+[119.448547] (-) TimerEvent: {}
+[119.549230] (-) TimerEvent: {}
+[119.649976] (-) TimerEvent: {}
+[119.750695] (-) TimerEvent: {}
+[119.851394] (-) TimerEvent: {}
+[119.952173] (-) TimerEvent: {}
+[120.052906] (-) TimerEvent: {}
+[120.153596] (-) TimerEvent: {}
+[120.254181] (-) TimerEvent: {}
+[120.354882] (-) TimerEvent: {}
+[120.455654] (-) TimerEvent: {}
+[120.556376] (-) TimerEvent: {}
+[120.657093] (-) TimerEvent: {}
+[120.757824] (-) TimerEvent: {}
+[120.858537] (-) TimerEvent: {}
+[120.959137] (-) TimerEvent: {}
+[121.059909] (-) TimerEvent: {}
+[121.160629] (-) TimerEvent: {}
+[121.261342] (-) TimerEvent: {}
+[121.362062] (-) TimerEvent: {}
+[121.462774] (-) TimerEvent: {}
+[121.563567] (-) TimerEvent: {}
+[121.664290] (-) TimerEvent: {}
+[121.765018] (-) TimerEvent: {}
+[121.865744] (-) TimerEvent: {}
+[121.966476] (-) TimerEvent: {}
+[122.067193] (-) TimerEvent: {}
+[122.168058] (-) TimerEvent: {}
+[122.268833] (-) TimerEvent: {}
+[122.369573] (-) TimerEvent: {}
+[122.470317] (-) TimerEvent: {}
+[122.571035] (-) TimerEvent: {}
+[122.671793] (-) TimerEvent: {}
+[122.772512] (-) TimerEvent: {}
+[122.873217] (-) TimerEvent: {}
+[122.973838] (-) TimerEvent: {}
+[123.074574] (-) TimerEvent: {}
+[123.175290] (-) TimerEvent: {}
+[123.276058] (-) TimerEvent: {}
+[123.376793] (-) TimerEvent: {}
+[123.477501] (-) TimerEvent: {}
+[123.578434] (-) TimerEvent: {}
+[123.679253] (-) TimerEvent: {}
+[123.780034] (-) TimerEvent: {}
+[123.880747] (-) TimerEvent: {}
+[123.981456] (-) TimerEvent: {}
+[124.082183] (-) TimerEvent: {}
+[124.182912] (-) TimerEvent: {}
+[124.283781] (-) TimerEvent: {}
+[124.384519] (-) TimerEvent: {}
+[124.485247] (-) TimerEvent: {}
+[124.585968] (-) TimerEvent: {}
+[124.686685] (-) TimerEvent: {}
+[124.787435] (-) TimerEvent: {}
+[124.888247] (-) TimerEvent: {}
+[124.988976] (-) TimerEvent: {}
+[125.089693] (-) TimerEvent: {}
+[125.190445] (-) TimerEvent: {}
+[125.291147] (-) TimerEvent: {}
+[125.391893] (-) TimerEvent: {}
+[125.492628] (-) TimerEvent: {}
+[125.593314] (-) TimerEvent: {}
+[125.693916] (-) TimerEvent: {}
+[125.794646] (-) TimerEvent: {}
+[125.895366] (-) TimerEvent: {}
+[125.996102] (-) TimerEvent: {}
+[126.096815] (-) TimerEvent: {}
+[126.197535] (-) TimerEvent: {}
+[126.298288] (-) TimerEvent: {}
+[126.398925] (-) TimerEvent: {}
+[126.499713] (-) TimerEvent: {}
+[126.600491] (-) TimerEvent: {}
+[126.701211] (-) TimerEvent: {}
+[126.801929] (-) TimerEvent: {}
+[126.902653] (-) TimerEvent: {}
+[127.003436] (-) TimerEvent: {}
+[127.104125] (-) TimerEvent: {}
+[127.204839] (-) TimerEvent: {}
+[127.305553] (-) TimerEvent: {}
+[127.406278] (-) TimerEvent: {}
+[127.506996] (-) TimerEvent: {}
+[127.607772] (-) TimerEvent: {}
+[127.708962] (-) TimerEvent: {}
+[127.809917] (-) TimerEvent: {}
+[127.910694] (-) TimerEvent: {}
+[128.011655] (-) TimerEvent: {}
+[128.112414] (-) TimerEvent: {}
+[128.213122] (-) TimerEvent: {}
+[128.313873] (-) TimerEvent: {}
+[128.414468] (-) TimerEvent: {}
+[128.515216] (-) TimerEvent: {}
+[128.615978] (-) TimerEvent: {}
+[128.716762] (-) TimerEvent: {}
+[128.817483] (-) TimerEvent: {}
+[128.918234] (-) TimerEvent: {}
+[129.018977] (-) TimerEvent: {}
+[129.119736] (-) TimerEvent: {}
+[129.220459] (-) TimerEvent: {}
+[129.321170] (-) TimerEvent: {}
+[129.421900] (-) TimerEvent: {}
+[129.522663] (-) TimerEvent: {}
+[129.623438] (-) TimerEvent: {}
+[129.724199] (-) TimerEvent: {}
+[129.824960] (-) TimerEvent: {}
+[129.925691] (-) TimerEvent: {}
+[130.026402] (-) TimerEvent: {}
+[130.127131] (-) TimerEvent: {}
+[130.227877] (-) TimerEvent: {}
+[130.328644] (-) TimerEvent: {}
+[130.429763] (-) TimerEvent: {}
+[130.530498] (-) TimerEvent: {}
+[130.631247] (-) TimerEvent: {}
+[130.732004] (-) TimerEvent: {}
+[130.832734] (-) TimerEvent: {}
+[130.933444] (-) TimerEvent: {}
+[131.034061] (-) TimerEvent: {}
+[131.134673] (-) TimerEvent: {}
+[131.235395] (-) TimerEvent: {}
+[131.336128] (-) TimerEvent: {}
+[131.436838] (-) TimerEvent: {}
+[131.537553] (-) TimerEvent: {}
+[131.638280] (-) TimerEvent: {}
+[131.739046] (-) TimerEvent: {}
+[131.839865] (-) TimerEvent: {}
+[131.940635] (-) TimerEvent: {}
+[132.041384] (-) TimerEvent: {}
+[132.142112] (-) TimerEvent: {}
+[132.242905] (-) TimerEvent: {}
+[132.343662] (-) TimerEvent: {}
+[132.444435] (-) TimerEvent: {}
+[132.545148] (-) TimerEvent: {}
+[132.645925] (-) TimerEvent: {}
+[132.746633] (-) TimerEvent: {}
+[132.847448] (-) TimerEvent: {}
+[132.948174] (-) TimerEvent: {}
+[133.048874] (-) TimerEvent: {}
+[133.149475] (-) TimerEvent: {}
+[133.250195] (-) TimerEvent: {}
+[133.350904] (-) TimerEvent: {}
+[133.451656] (-) TimerEvent: {}
+[133.552379] (-) TimerEvent: {}
+[133.653106] (-) TimerEvent: {}
+[133.753825] (-) TimerEvent: {}
+[133.854426] (-) TimerEvent: {}
+[133.955154] (-) TimerEvent: {}
+[134.055919] (-) TimerEvent: {}
+[134.156645] (-) TimerEvent: {}
+[134.257355] (-) TimerEvent: {}
+[134.358090] (-) TimerEvent: {}
+[134.458814] (-) TimerEvent: {}
+[134.559563] (-) TimerEvent: {}
+[134.660299] (-) TimerEvent: {}
+[134.761052] (-) TimerEvent: {}
+[134.861783] (-) TimerEvent: {}
+[134.962514] (-) TimerEvent: {}
+[135.063321] (-) TimerEvent: {}
+[135.164112] (-) TimerEvent: {}
+[135.264847] (-) TimerEvent: {}
+[135.365580] (-) TimerEvent: {}
+[135.466328] (-) TimerEvent: {}
+[135.567075] (-) TimerEvent: {}
+[135.667842] (-) TimerEvent: {}
+[135.768543] (-) TimerEvent: {}
+[135.869184] (-) TimerEvent: {}
+[135.969936] (-) TimerEvent: {}
+[136.070666] (-) TimerEvent: {}
+[136.171394] (-) TimerEvent: {}
+[136.272157] (-) TimerEvent: {}
+[136.372898] (-) TimerEvent: {}
+[136.473601] (-) TimerEvent: {}
+[136.574234] (-) TimerEvent: {}
+[136.674980] (-) TimerEvent: {}
+[136.775726] (-) TimerEvent: {}
+[136.876445] (-) TimerEvent: {}
+[136.977166] (-) TimerEvent: {}
+[137.077894] (-) TimerEvent: {}
+[137.178591] (-) TimerEvent: {}
+[137.279196] (-) TimerEvent: {}
+[137.379960] (-) TimerEvent: {}
+[137.480693] (-) TimerEvent: {}
+[137.581418] (-) TimerEvent: {}
+[137.682128] (-) TimerEvent: {}
+[137.782857] (-) TimerEvent: {}
+[137.883669] (-) TimerEvent: {}
+[137.984391] (-) TimerEvent: {}
+[138.085119] (-) TimerEvent: {}
+[138.185854] (-) TimerEvent: {}
+[138.286582] (-) TimerEvent: {}
+[138.387325] (-) TimerEvent: {}
+[138.488087] (-) TimerEvent: {}
+[138.588862] (-) TimerEvent: {}
+[138.689610] (-) TimerEvent: {}
+[138.790405] (-) TimerEvent: {}
+[138.891143] (-) TimerEvent: {}
+[138.991918] (-) TimerEvent: {}
+[139.092674] (-) TimerEvent: {}
+[139.193375] (-) TimerEvent: {}
+[139.293982] (-) TimerEvent: {}
+[139.394733] (-) TimerEvent: {}
+[139.495466] (-) TimerEvent: {}
+[139.596180] (-) TimerEvent: {}
+[139.696926] (-) TimerEvent: {}
+[139.797663] (-) TimerEvent: {}
+[139.898359] (-) TimerEvent: {}
+[139.998972] (-) TimerEvent: {}
+[140.099736] (-) TimerEvent: {}
+[140.200476] (-) TimerEvent: {}
+[140.301206] (-) TimerEvent: {}
+[140.401922] (-) TimerEvent: {}
+[140.502657] (-) TimerEvent: {}
+[140.603488] (-) TimerEvent: {}
+[140.704220] (-) TimerEvent: {}
+[140.804952] (-) TimerEvent: {}
+[140.905676] (-) TimerEvent: {}
+[141.006411] (-) TimerEvent: {}
+[141.107139] (-) TimerEvent: {}
+[141.207922] (-) TimerEvent: {}
+[141.308718] (-) TimerEvent: {}
+[141.409456] (-) TimerEvent: {}
+[141.510187] (-) TimerEvent: {}
+[141.610913] (-) TimerEvent: {}
+[141.711674] (-) TimerEvent: {}
+[141.812385] (-) TimerEvent: {}
+[141.913090] (-) TimerEvent: {}
+[142.013754] (-) TimerEvent: {}
+[142.114452] (-) TimerEvent: {}
+[142.215189] (-) TimerEvent: {}
+[142.315921] (-) TimerEvent: {}
+[142.416626] (-) TimerEvent: {}
+[142.517332] (-) TimerEvent: {}
+[142.618009] (-) TimerEvent: {}
+[142.718610] (-) TimerEvent: {}
+[142.819338] (-) TimerEvent: {}
+[142.920085] (-) TimerEvent: {}
+[143.020796] (-) TimerEvent: {}
+[143.121529] (-) TimerEvent: {}
+[143.222261] (-) TimerEvent: {}
+[143.323000] (-) TimerEvent: {}
+[143.423818] (-) TimerEvent: {}
+[143.524546] (-) TimerEvent: {}
+[143.625254] (-) TimerEvent: {}
+[143.725982] (-) TimerEvent: {}
+[143.826688] (-) TimerEvent: {}
+[143.927429] (-) TimerEvent: {}
+[144.028187] (-) TimerEvent: {}
+[144.128909] (-) TimerEvent: {}
+[144.229621] (-) TimerEvent: {}
+[144.330324] (-) TimerEvent: {}
+[144.431048] (-) TimerEvent: {}
+[144.531829] (-) TimerEvent: {}
+[144.632529] (-) TimerEvent: {}
+[144.733164] (-) TimerEvent: {}
+[144.833936] (-) TimerEvent: {}
+[144.934666] (-) TimerEvent: {}
+[145.035435] (-) TimerEvent: {}
+[145.136161] (-) TimerEvent: {}
+[145.236887] (-) TimerEvent: {}
+[145.337593] (-) TimerEvent: {}
+[145.438249] (-) TimerEvent: {}
+[145.538989] (-) TimerEvent: {}
+[145.639771] (-) TimerEvent: {}
+[145.740494] (-) TimerEvent: {}
+[145.841206] (-) TimerEvent: {}
+[145.941895] (-) TimerEvent: {}
+[146.042587] (-) TimerEvent: {}
+[146.143248] (-) TimerEvent: {}
+[146.244023] (-) TimerEvent: {}
+[146.344742] (-) TimerEvent: {}
+[146.445447] (-) TimerEvent: {}
+[146.546153] (-) TimerEvent: {}
+[146.646871] (-) TimerEvent: {}
+[146.747786] (-) TimerEvent: {}
+[146.848583] (-) TimerEvent: {}
+[146.949317] (-) TimerEvent: {}
+[147.050046] (-) TimerEvent: {}
+[147.150771] (-) TimerEvent: {}
+[147.251525] (-) TimerEvent: {}
+[147.352240] (-) TimerEvent: {}
+[147.453066] (-) TimerEvent: {}
+[147.553861] (-) TimerEvent: {}
+[147.654621] (-) TimerEvent: {}
+[147.755434] (-) TimerEvent: {}
+[147.856215] (-) TimerEvent: {}
+[147.957038] (-) TimerEvent: {}
+[148.057797] (-) TimerEvent: {}
+[148.158875] (-) TimerEvent: {}
+[148.259603] (-) TimerEvent: {}
+[148.360337] (-) TimerEvent: {}
+[148.461104] (-) TimerEvent: {}
+[148.561881] (-) TimerEvent: {}
+[148.662599] (-) TimerEvent: {}
+[148.763320] (-) TimerEvent: {}
+[148.865315] (-) TimerEvent: {}
+[148.966029] (-) TimerEvent: {}
+[149.066749] (-) TimerEvent: {}
+[149.167501] (-) TimerEvent: {}
+[149.268223] (-) TimerEvent: {}
+[149.368921] (-) TimerEvent: {}
+[149.469512] (-) TimerEvent: {}
+[149.570234] (-) TimerEvent: {}
+[149.670955] (-) TimerEvent: {}
+[149.771712] (-) TimerEvent: {}
+[149.872434] (-) TimerEvent: {}
+[149.973173] (-) TimerEvent: {}
+[150.073887] (-) TimerEvent: {}
+[150.174465] (-) TimerEvent: {}
+[150.275049] (-) TimerEvent: {}
+[150.375819] (-) TimerEvent: {}
+[150.476540] (-) TimerEvent: {}
+[150.577264] (-) TimerEvent: {}
+[150.677991] (-) TimerEvent: {}
+[150.778912] (-) TimerEvent: {}
+[150.879690] (-) TimerEvent: {}
+[150.980424] (-) TimerEvent: {}
+[151.081187] (-) TimerEvent: {}
+[151.181932] (-) TimerEvent: {}
+[151.282683] (-) TimerEvent: {}
+[151.383630] (-) TimerEvent: {}
+[151.484375] (-) TimerEvent: {}
+[151.585150] (-) TimerEvent: {}
+[151.685940] (-) TimerEvent: {}
+[151.786663] (-) TimerEvent: {}
+[151.887389] (-) TimerEvent: {}
+[151.988186] (-) TimerEvent: {}
+[152.088946] (-) TimerEvent: {}
+[152.189607] (-) TimerEvent: {}
+[152.290342] (-) TimerEvent: {}
+[152.391114] (-) TimerEvent: {}
+[152.491912] (-) TimerEvent: {}
+[152.592648] (-) TimerEvent: {}
+[152.693380] (-) TimerEvent: {}
+[152.794071] (-) TimerEvent: {}
+[152.894690] (-) TimerEvent: {}
+[152.995469] (-) TimerEvent: {}
+[153.096171] (-) TimerEvent: {}
+[153.196881] (-) TimerEvent: {}
+[153.297497] (-) TimerEvent: {}
+[153.398132] (-) TimerEvent: {}
+[153.498975] (-) TimerEvent: {}
+[153.599893] (-) TimerEvent: {}
+[153.700657] (-) TimerEvent: {}
+[153.801333] (-) TimerEvent: {}
+[153.902201] (-) TimerEvent: {}
+[154.002957] (-) TimerEvent: {}
+[154.103767] (-) TimerEvent: {}
+[154.204846] (-) TimerEvent: {}
+[154.305597] (-) TimerEvent: {}
+[154.406324] (-) TimerEvent: {}
+[154.507086] (-) TimerEvent: {}
+[154.607934] (-) TimerEvent: {}
+[154.708684] (-) TimerEvent: {}
+[154.809365] (-) TimerEvent: {}
+[154.909907] (-) TimerEvent: {}
+[155.010514] (-) TimerEvent: {}
+[155.111227] (-) TimerEvent: {}
+[155.211988] (-) TimerEvent: {}
+[155.312704] (-) TimerEvent: {}
+[155.413462] (-) TimerEvent: {}
+[155.514213] (-) TimerEvent: {}
+[155.615204] (-) TimerEvent: {}
+[155.715936] (-) TimerEvent: {}
+[155.816545] (-) TimerEvent: {}
+[155.917268] (-) TimerEvent: {}
+[156.017996] (-) TimerEvent: {}
+[156.118719] (-) TimerEvent: {}
+[156.219487] (-) TimerEvent: {}
+[156.320184] (-) TimerEvent: {}
+[156.420821] (-) TimerEvent: {}
+[156.521513] (-) TimerEvent: {}
+[156.622220] (-) TimerEvent: {}
+[156.722959] (-) TimerEvent: {}
+[156.823737] (-) TimerEvent: {}
+[156.924460] (-) TimerEvent: {}
+[157.025193] (-) TimerEvent: {}
+[157.125908] (-) TimerEvent: {}
+[157.226625] (-) TimerEvent: {}
+[157.327335] (-) TimerEvent: {}
+[157.428091] (-) TimerEvent: {}
+[157.528781] (-) TimerEvent: {}
+[157.629396] (-) TimerEvent: {}
+[157.730112] (-) TimerEvent: {}
+[157.830848] (-) TimerEvent: {}
+[157.931568] (-) TimerEvent: {}
+[158.032301] (-) TimerEvent: {}
+[158.133026] (-) TimerEvent: {}
+[158.233723] (-) TimerEvent: {}
+[158.334322] (-) TimerEvent: {}
+[158.435043] (-) TimerEvent: {}
+[158.535804] (-) TimerEvent: {}
+[158.636540] (-) TimerEvent: {}
+[158.737272] (-) TimerEvent: {}
+[158.838010] (-) TimerEvent: {}
+[158.938756] (-) TimerEvent: {}
+[159.039561] (-) TimerEvent: {}
+[159.140275] (-) TimerEvent: {}
+[159.240978] (-) TimerEvent: {}
+[159.341701] (-) TimerEvent: {}
+[159.442447] (-) TimerEvent: {}
+[159.543281] (-) TimerEvent: {}
+[159.644058] (-) TimerEvent: {}
+[159.744789] (-) TimerEvent: {}
+[159.845483] (-) TimerEvent: {}
+[159.946196] (-) TimerEvent: {}
+[160.046905] (-) TimerEvent: {}
+[160.147657] (-) TimerEvent: {}
+[160.248406] (-) TimerEvent: {}
+[160.349141] (-) TimerEvent: {}
+[160.449864] (-) TimerEvent: {}
+[160.550589] (-) TimerEvent: {}
+[160.651320] (-) TimerEvent: {}
+[160.752070] (-) TimerEvent: {}
+[160.852895] (-) TimerEvent: {}
+[160.953568] (-) TimerEvent: {}
+[161.054175] (-) TimerEvent: {}
+[161.154889] (-) TimerEvent: {}
+[161.255636] (-) TimerEvent: {}
+[161.356356] (-) TimerEvent: {}
+[161.457062] (-) TimerEvent: {}
+[161.557785] (-) TimerEvent: {}
+[161.658462] (-) TimerEvent: {}
+[161.759119] (-) TimerEvent: {}
+[161.859879] (-) TimerEvent: {}
+[161.960595] (-) TimerEvent: {}
+[162.061313] (-) TimerEvent: {}
+[162.162031] (-) TimerEvent: {}
+[162.262751] (-) TimerEvent: {}
+[162.363526] (-) TimerEvent: {}
+[162.464285] (-) TimerEvent: {}
+[162.565010] (-) TimerEvent: {}
+[162.665716] (-) TimerEvent: {}
+[162.766434] (-) TimerEvent: {}
+[162.867178] (-) TimerEvent: {}
+[162.967964] (-) TimerEvent: {}
+[163.068712] (-) TimerEvent: {}
+[163.169447] (-) TimerEvent: {}
+[163.270162] (-) TimerEvent: {}
+[163.370878] (-) TimerEvent: {}
+[163.471594] (-) TimerEvent: {}
+[163.572318] (-) TimerEvent: {}
+[163.673003] (-) TimerEvent: {}
+[163.773883] (-) TimerEvent: {}
+[163.874602] (-) TimerEvent: {}
+[163.975312] (-) TimerEvent: {}
+[164.076059] (-) TimerEvent: {}
+[164.176787] (-) TimerEvent: {}
+[164.277501] (-) TimerEvent: {}
+[164.378478] (-) TimerEvent: {}
+[164.479087] (-) TimerEvent: {}
+[164.579842] (-) TimerEvent: {}
+[164.680572] (-) TimerEvent: {}
+[164.781297] (-) TimerEvent: {}
+[164.882013] (-) TimerEvent: {}
+[164.982777] (-) TimerEvent: {}
+[165.083939] (-) TimerEvent: {}
+[165.184702] (-) TimerEvent: {}
+[165.285427] (-) TimerEvent: {}
+[165.386127] (-) TimerEvent: {}
+[165.486835] (-) TimerEvent: {}
+[165.587567] (-) TimerEvent: {}
+[165.688307] (-) TimerEvent: {}
+[165.789096] (-) TimerEvent: {}
+[165.889838] (-) TimerEvent: {}
+[165.990533] (-) TimerEvent: {}
+[166.091252] (-) TimerEvent: {}
+[166.191987] (-) TimerEvent: {}
+[166.292710] (-) TimerEvent: {}
+[166.393419] (-) TimerEvent: {}
+[166.494090] (-) TimerEvent: {}
+[166.594857] (-) TimerEvent: {}
+[166.695586] (-) TimerEvent: {}
+[166.796330] (-) TimerEvent: {}
+[166.897063] (-) TimerEvent: {}
+[166.997817] (-) TimerEvent: {}
+[167.098566] (-) TimerEvent: {}
+[167.199188] (-) TimerEvent: {}
+[167.299978] (-) TimerEvent: {}
+[167.400708] (-) TimerEvent: {}
+[167.501442] (-) TimerEvent: {}
+[167.602157] (-) TimerEvent: {}
+[167.704890] (-) TimerEvent: {}
+[167.805628] (-) TimerEvent: {}
+[167.906351] (-) TimerEvent: {}
+[168.007062] (-) TimerEvent: {}
+[168.107802] (-) TimerEvent: {}
+[168.208541] (-) TimerEvent: {}
+[168.309284] (-) TimerEvent: {}
+[168.409965] (-) TimerEvent: {}
+[168.510583] (-) TimerEvent: {}
+[168.611331] (-) TimerEvent: {}
+[168.712067] (-) TimerEvent: {}
+[168.812805] (-) TimerEvent: {}
+[168.913528] (-) TimerEvent: {}
+[169.014238] (-) TimerEvent: {}
+[169.114939] (-) TimerEvent: {}
+[169.215550] (-) TimerEvent: {}
+[169.316293] (-) TimerEvent: {}
+[169.417025] (-) TimerEvent: {}
+[169.517768] (-) TimerEvent: {}
+[169.618503] (-) TimerEvent: {}
+[169.719237] (-) TimerEvent: {}
+[169.820002] (-) TimerEvent: {}
+[169.920751] (-) TimerEvent: {}
+[170.021493] (-) TimerEvent: {}
+[170.122239] (-) TimerEvent: {}
+[170.222977] (-) TimerEvent: {}
+[170.323727] (-) TimerEvent: {}
+[170.424447] (-) TimerEvent: {}
+[170.525058] (-) TimerEvent: {}
+[170.625793] (-) TimerEvent: {}
+[170.726517] (-) TimerEvent: {}
+[170.827238] (-) TimerEvent: {}
+[170.928008] (-) TimerEvent: {}
+[171.028737] (-) TimerEvent: {}
+[171.129424] (-) TimerEvent: {}
+[171.230047] (-) TimerEvent: {}
+[171.330778] (-) TimerEvent: {}
+[171.431525] (-) TimerEvent: {}
+[171.532218] (-) TimerEvent: {}
+[171.632988] (-) TimerEvent: {}
+[171.733705] (-) TimerEvent: {}
+[171.834387] (-) TimerEvent: {}
+[171.935003] (-) TimerEvent: {}
+[172.035754] (-) TimerEvent: {}
+[172.136478] (-) TimerEvent: {}
+[172.237203] (-) TimerEvent: {}
+[172.337936] (-) TimerEvent: {}
+[172.438684] (-) TimerEvent: {}
+[172.539484] (-) TimerEvent: {}
+[172.640231] (-) TimerEvent: {}
+[172.740962] (-) TimerEvent: {}
+[172.841697] (-) TimerEvent: {}
+[172.942434] (-) TimerEvent: {}
+[173.043225] (-) TimerEvent: {}
+[173.143991] (-) TimerEvent: {}
+[173.244654] (-) TimerEvent: {}
+[173.345403] (-) TimerEvent: {}
+[173.446134] (-) TimerEvent: {}
+[173.546869] (-) TimerEvent: {}
+[173.647643] (-) TimerEvent: {}
+[173.748427] (-) TimerEvent: {}
+[173.849120] (-) TimerEvent: {}
+[173.949735] (-) TimerEvent: {}
+[174.050469] (-) TimerEvent: {}
+[174.151200] (-) TimerEvent: {}
+[174.251977] (-) TimerEvent: {}
+[174.352707] (-) TimerEvent: {}
+[174.453450] (-) TimerEvent: {}
+[174.554124] (-) TimerEvent: {}
+[174.654761] (-) TimerEvent: {}
+[174.755503] (-) TimerEvent: {}
+[174.856224] (-) TimerEvent: {}
+[174.956928] (-) TimerEvent: {}
+[175.057669] (-) TimerEvent: {}
+[175.158382] (-) TimerEvent: {}
+[175.259092] (-) TimerEvent: {}
+[175.359933] (-) TimerEvent: {}
+[175.460652] (-) TimerEvent: {}
+[175.561422] (-) TimerEvent: {}
+[175.662193] (-) TimerEvent: {}
+[175.762936] (-) TimerEvent: {}
+[175.863827] (-) TimerEvent: {}
+[175.964420] (-) TimerEvent: {}
+[176.065123] (-) TimerEvent: {}
+[176.165834] (-) TimerEvent: {}
+[176.266745] (-) TimerEvent: {}
+[176.367630] (-) TimerEvent: {}
+[176.468229] (-) TimerEvent: {}
+[176.568846] (-) TimerEvent: {}
+[176.669608] (-) TimerEvent: {}
+[176.770213] (-) TimerEvent: {}
+[176.870807] (-) TimerEvent: {}
+[176.971375] (-) TimerEvent: {}
+[177.072009] (-) TimerEvent: {}
+[177.172590] (-) TimerEvent: {}
+[177.273223] (-) TimerEvent: {}
+[177.294810] (fast_lio) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking CXX executable fastlio_mapping\x1b[0m\n'}
+[177.373394] (-) TimerEvent: {}
+[177.474161] (-) TimerEvent: {}
+[177.575121] (-) TimerEvent: {}
+[177.676136] (-) TimerEvent: {}
+[177.777179] (-) TimerEvent: {}
+[177.878128] (-) TimerEvent: {}
+[177.979208] (-) TimerEvent: {}
+[178.080100] (-) TimerEvent: {}
+[178.180692] (-) TimerEvent: {}
+[178.281585] (-) TimerEvent: {}
+[178.382220] (-) TimerEvent: {}
+[178.482859] (-) TimerEvent: {}
+[178.584048] (-) TimerEvent: {}
+[178.685257] (-) TimerEvent: {}
+[178.786242] (-) TimerEvent: {}
+[178.886913] (-) TimerEvent: {}
+[178.987553] (-) TimerEvent: {}
+[179.088208] (-) TimerEvent: {}
+[179.188817] (-) TimerEvent: {}
+[179.289493] (-) TimerEvent: {}
+[179.390146] (-) TimerEvent: {}
+[179.490757] (-) TimerEvent: {}
+[179.591368] (-) TimerEvent: {}
+[179.692143] (-) TimerEvent: {}
+[179.792759] (-) TimerEvent: {}
+[179.893406] (-) TimerEvent: {}
+[179.994055] (-) TimerEvent: {}
+[180.094758] (-) TimerEvent: {}
+[180.195519] (-) TimerEvent: {}
+[180.296308] (-) TimerEvent: {}
+[180.396877] (-) TimerEvent: {}
+[180.497433] (-) TimerEvent: {}
+[180.597988] (-) TimerEvent: {}
+[180.698577] (-) TimerEvent: {}
+[180.799218] (-) TimerEvent: {}
+[180.874246] (fast_lio) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[180.887100] (fast_lio) StdoutLine: {'line': b'[100%] Built target fastlio_mapping\n'}
+[180.899511] (-) TimerEvent: {}
+[180.910717] (fast_lio) CommandEnded: {'returncode': 0}
+[180.921100] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'install'}
+[180.999581] (-) TimerEvent: {}
+[181.088166] (fast_lio) Command: {'cmd': ['/home/kapooreng01/.local/bin/cmake', '--install', '/home/kapooreng01/fastlio_ws/build/fast_lio'], 'cwd': '/home/kapooreng01/fastlio_ws/build/fast_lio', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'kapooreng01'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/kapooreng01/fastlio_ws/install/fast_lio/lib:/home/kapooreng01/livox_ws/install/livox_ros2_driver/lib:/home/kapooreng01/livox_ws/install/livox_interfaces/lib:/home/kapooreng01/ros2_gps/install/ublox_nav_sat_fix_hp_node/lib:/home/kapooreng01/ros2_gps/install/ublox_dgnss_node/lib:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs/lib:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces/lib:/home/kapooreng01/ros2_gps/install/ntrip_client_node/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/kapooreng01'), ('OLDPWD', '/home/kapooreng01'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '3668'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/kapooreng01/fastlio_ws/install:/home/kapooreng01/livox_ws/install:/home/kapooreng01/combined_commands/mapping_logger/install:/home/kapooreng01/ros2_gps/install:/home/kapooreng01/ros_imu_ws/install:/home/kapooreng01/yahboom_imu_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'kapooreng01'), ('_', '/home/kapooreng01/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'kapooreng01'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/kapooreng01/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jesono1:@/tmp/.ICE-unix/2841,unix/jesono1:/tmp/.ICE-unix/2841'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/504d60b3_c386_4457_82f0_ddcb0412d44e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/home/kapooreng01/fastlio_ws/install/fast_lio:/home/kapooreng01/livox_ws/install/livox_ros2_driver:/home/kapooreng01/livox_ws/install/livox_sdk_vendor:/home/kapooreng01/livox_ws/install/livox_interfaces:/home/kapooreng01/combined_commands/mapping_logger/install/mobile_mapping_logger:/home/kapooreng01/ros2_gps/install/ublox_dgnss:/home/kapooreng01/ros2_gps/install/ublox_nav_sat_fix_hp_node:/home/kapooreng01/ros2_gps/install/ublox_dgnss_node:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces:/home/kapooreng01/ros2_gps/install/ntrip_client_node:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/kapooreng01/fastlio_ws/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/home/kapooreng01/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/kapooreng01/ros_imu_ws/build/imu_ros2_device:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device/lib/python3.10/site-packages:/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages:/home/kapooreng01/livox_ws/install/livox_interfaces/local/lib/python3.10/dist-packages:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs/local/lib/python3.10/dist-packages:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/kapooreng01/fastlio_ws/install/fast_lio:/home/kapooreng01/livox_ws/install/livox_ros2_driver:/home/kapooreng01/livox_ws/install/livox_sdk_vendor:/home/kapooreng01/livox_ws/install/livox_interfaces:/home/kapooreng01/combined_commands/mapping_logger/install/mobile_mapping_logger:/home/kapooreng01/ros2_gps/install/ublox_dgnss:/home/kapooreng01/ros2_gps/install/ublox_nav_sat_fix_hp_node:/home/kapooreng01/ros2_gps/install/ublox_dgnss_node:/home/kapooreng01/ros2_gps/install/ublox_ubx_msgs:/home/kapooreng01/ros2_gps/install/ublox_ubx_interfaces:/home/kapooreng01/ros2_gps/install/ntrip_client_node:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble')]), 'shell': False}
+[181.099766] (-) TimerEvent: {}
+[181.200522] (-) TimerEvent: {}
+[181.254408] (fast_lio) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[181.255271] (fast_lio) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[181.257720] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio\n'}
+[181.259387] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.h\n'}
+[181.260138] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.h\n'}
+[181.260672] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.h\n'}
+[181.261229] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.h\n'}
+[181.261779] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_c__visibility_control.h\n'}
+[181.262162] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/library_path.sh\n'}
+[181.262479] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/library_path.dsv\n'}
+[181.263465] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h\n'}
+[181.263997] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[181.265220] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__builder.hpp\n'}
+[181.265773] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.hpp\n'}
+[181.266329] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__traits.hpp\n'}
+[181.266905] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.hpp\n'}
+[181.267587] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.hpp\n'}
+[181.268311] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[181.269621] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[181.270164] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[181.271141] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h\n'}
+[181.271874] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[181.272792] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[181.273251] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/pythonpath.sh\n'}
+[181.273440] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/pythonpath.dsv\n'}
+[181.273862] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[181.274480] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[181.275072] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[181.275669] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[181.277048] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py\n'}
+[181.277624] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c\n'}
+[181.278186] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[181.278839] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[181.279380] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[181.280020] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[181.280585] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[181.281181] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/libfast_lio__rosidl_generator_py.so\n'}
+[181.281741] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py\n'}
+[181.282342] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py\n'}
+[181.283071] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d_s.c\n'}
+[181.283632] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[181.284022] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[181.284368] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[181.285255] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/rust_packages/fast_lio\n'}
+[181.285834] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/Cargo.toml\n'}
+[181.286148] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/build.rs\n'}
+[181.286458] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/src/lib.rs\n'}
+[181.286730] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/src/msg.rs\n'}
+[181.286956] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/src/msg/rmw.rs\n'}
+[181.287279] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/msg/Pose6D.idl\n'}
+[181.287537] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/msg/Pose6D.msg\n'}
+[181.287829] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/fast_lio/fastlio_mapping\n'}
+[181.288197] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/horizon.yaml\n'}
+[181.288626] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/mid360.yaml\n'}
+[181.288865] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/mid40.yaml\n'}
+[181.289228] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/ouster64.yaml\n'}
+[181.289579] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/velodyne.yaml\n'}
+[181.289887] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch\n'}
+[181.290176] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/launch/mapping.launch.py\n'}
+[181.290397] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rviz/fastlio.rviz\n'}
+[181.290611] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio\n'}
+[181.290926] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio\n'}
+[181.291209] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh\n'}
+[181.291592] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv\n'}
+[181.291896] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/path.sh\n'}
+[181.292237] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/path.dsv\n'}
+[181.292529] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.bash\n'}
+[181.292784] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.sh\n'}
+[181.293139] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.zsh\n'}
+[181.293361] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.dsv\n'}
+[181.293576] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/package.dsv\n'}
+[181.300651] (-) TimerEvent: {}
+[181.303316] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/packages/fast_lio\n'}
+[181.303974] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake\n'}
+[181.304363] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[181.304888] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[181.305208] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[181.305582] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[181.305938] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[181.306185] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[181.306416] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake\n'}
+[181.306638] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake\n'}
+[181.306857] (fast_lio) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/package.xml\n'}
+[181.307215] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so\n'}
+[181.308276] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so\n'}
+[181.309438] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so\n'}
+[181.310441] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so\n'}
+[181.311331] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so\n'}
+[181.312410] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so\n'}
+[181.313509] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so\n'}
+[181.395105] (fast_lio) StdoutLine: {'line': b"Listing '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio'...\n"}
+[181.395543] (fast_lio) StdoutLine: {'line': b"Compiling '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py'...\n"}
+[181.395697] (fast_lio) StdoutLine: {'line': b"Listing '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg'...\n"}
+[181.400811] (-) TimerEvent: {}
+[181.409360] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so\n'}
+[181.410316] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake\n'}
+[181.410720] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake\n'}
+[181.411359] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[181.411751] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake\n'}
+[181.412432] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cppExport.cmake\n'}
+[181.413512] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[181.413946] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake\n'}
+[181.414590] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake\n'}
+[181.414923] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake\n'}
+[181.415601] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake\n'}
+[181.415858] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake\n'}
+[181.416936] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[181.417185] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake\n'}
+[181.417915] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake\n'}
+[181.418178] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake\n'}
+[181.419257] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake\n'}
+[181.419574] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake\n'}
+[181.427976] (fast_lio) CommandEnded: {'returncode': 0}
+[181.500991] (-) TimerEvent: {}
+[181.523800] (fast_lio) JobEnded: {'identifier': 'fast_lio', 'rc': 0}
+[181.530250] (-) EventReactorShutdown: {}

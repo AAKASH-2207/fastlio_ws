@@ -1,0 +1,455 @@
+[0.027s] Invoking command in '/home/kapooreng01/fastlio_ws/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake /home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2 -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kapooreng01/fastlio_ws/install/fast_lio
+[0.186s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.187s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.187s]   CMake.
+[0.187s] 
+[0.187s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.187s]   to tell CMake that the project requires at least <min> but has been updated
+[0.187s]   to work with policies introduced by <max> or earlier.
+[0.187s] 
+[0.187s] [0m
+[0.283s] -- The C compiler identification is GNU 11.4.0
+[0.445s] -- The CXX compiler identification is GNU 11.4.0
+[0.466s] -- Detecting C compiler ABI info
+[0.601s] -- Detecting C compiler ABI info - done
+[0.651s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.651s] -- Detecting C compile features
+[0.652s] -- Detecting C compile features - done
+[0.686s] -- Detecting CXX compiler ABI info
+[0.843s] -- Detecting CXX compiler ABI info - done
+[0.902s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.903s] -- Detecting CXX compile features
+[0.905s] -- Detecting CXX compile features - done
+[0.931s] [0mCurrent CPU archtecture: aarch64[0m
+[1.625s] [33mCMake Warning (dev) at CMakeLists.txt:47 (find_package):
+[1.626s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[1.626s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[1.626s]   the cmake_policy command to set the policy and suppress this warning.
+[1.627s] 
+[1.627s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.627s] [0m
+[1.795s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found version "3.10.12")
+[1.802s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.124s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[2.276s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.418s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[2.528s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.542s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.567s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.602s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.648s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.778s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.787s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.993s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")
+[3.101s] -- Found FastRTPS: /opt/ros/humble/include
+[3.195s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.220s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.351s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.354s] -- Found Threads: TRUE
+[3.508s] -- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)
+[3.580s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[3.615s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.661s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[3.708s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[3.735s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[3.788s] -- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)
+[3.886s] [33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:146 (find_package):
+[3.886s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[3.886s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[3.886s]   cmake_policy command to set the policy and suppress this warning.
+[3.887s] 
+[3.887s]   CMake variable EIGEN_ROOT is set to:
+[3.887s] 
+[3.887s]     /usr/include/eigen3
+[3.887s] 
+[3.887s]   For compatibility, find_package is ignoring the variable, but code in a
+[3.887s]   .cmake module might still use it.
+[3.887s] Call Stack (most recent call first):
+[3.887s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:299 (find_eigen)
+[3.887s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[3.888s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[3.888s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[3.888s]   /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[3.888s]   /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+[3.888s]   CMakeLists.txt:60 (find_package)
+[3.888s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.888s] [0m
+[3.896s] -- Checking for module 'eigen3'
+[3.917s] --   Found eigen3, version 3.4.0
+[3.976s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1")
+[3.976s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[3.977s] [33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):
+[3.977s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[3.977s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[3.977s]   set the policy and suppress this warning.
+[3.978s] 
+[3.978s] Call Stack (most recent call first):
+[3.978s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)
+[3.978s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[3.978s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[3.978s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[3.978s]   /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[3.979s]   /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+[3.979s]   CMakeLists.txt:60 (find_package)
+[3.979s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.979s] [0m
+[4.047s] [33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:44 (find_package):
+[4.048s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[4.048s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[4.048s]   cmake_policy command to set the policy and suppress this warning.
+[4.048s] 
+[4.048s]   CMake variable FLANN_ROOT is set to:
+[4.049s] 
+[4.049s]     /usr
+[4.049s] 
+[4.049s]   For compatibility, find_package is ignoring the variable, but code in a
+[4.049s]   .cmake module might still use it.
+[4.050s] Call Stack (most recent call first):
+[4.050s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:256 (find_package)
+[4.050s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:301 (find_flann)
+[4.050s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[4.050s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[4.050s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[4.051s]   /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[4.051s]   /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+[4.051s]   CMakeLists.txt:60 (find_package)
+[4.051s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.051s] [0m
+[4.078s] -- Checking for module 'flann'
+[4.100s] --   Found flann, version 1.9.1
+[4.214s] -- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so
+[4.214s] -- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+[6.830s] -- Checking for module 'libusb-1.0'
+[6.883s] --   Found libusb-1.0, version 1.0.25
+[7.016s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so
+[7.021s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[7.186s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[7.782s] [33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):
+[7.782s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[7.782s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[7.782s]   set the policy and suppress this warning.
+[7.782s] 
+[7.782s] Call Stack (most recent call first):
+[7.783s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)
+[7.783s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[7.783s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[7.783s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[7.783s]   /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[7.783s]   /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+[7.783s]   CMakeLists.txt:60 (find_package)
+[7.783s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.783s] [0m
+[7.809s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[7.823s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[7.835s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[8.414s] -- Found Qhull version 8.0.2
+[8.998s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[9.574s] -- Found PCL_COMMON: /usr/lib/aarch64-linux-gnu/libpcl_common.so
+[9.576s] -- Found PCL_KDTREE: /usr/lib/aarch64-linux-gnu/libpcl_kdtree.so
+[9.579s] -- Found PCL_OCTREE: /usr/lib/aarch64-linux-gnu/libpcl_octree.so
+[9.582s] -- Found PCL_SEARCH: /usr/lib/aarch64-linux-gnu/libpcl_search.so
+[9.585s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/aarch64-linux-gnu/libpcl_sample_consensus.so
+[9.587s] -- Found PCL_FILTERS: /usr/lib/aarch64-linux-gnu/libpcl_filters.so
+[9.589s] -- Found PCL_2D: /usr/include/pcl-1.12
+[9.590s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12
+[9.593s] -- Found PCL_IO: /usr/lib/aarch64-linux-gnu/libpcl_io.so
+[9.596s] -- Found PCL_FEATURES: /usr/lib/aarch64-linux-gnu/libpcl_features.so
+[9.599s] -- Found PCL_ML: /usr/lib/aarch64-linux-gnu/libpcl_ml.so
+[9.602s] -- Found PCL_SEGMENTATION: /usr/lib/aarch64-linux-gnu/libpcl_segmentation.so
+[9.605s] -- Found PCL_VISUALIZATION: /usr/lib/aarch64-linux-gnu/libpcl_visualization.so
+[9.608s] -- Found PCL_SURFACE: /usr/lib/aarch64-linux-gnu/libpcl_surface.so
+[9.611s] -- Found PCL_REGISTRATION: /usr/lib/aarch64-linux-gnu/libpcl_registration.so
+[9.614s] -- Found PCL_KEYPOINTS: /usr/lib/aarch64-linux-gnu/libpcl_keypoints.so
+[9.617s] -- Found PCL_TRACKING: /usr/lib/aarch64-linux-gnu/libpcl_tracking.so
+[9.620s] -- Found PCL_RECOGNITION: /usr/lib/aarch64-linux-gnu/libpcl_recognition.so
+[9.623s] -- Found PCL_STEREO: /usr/lib/aarch64-linux-gnu/libpcl_stereo.so
+[9.626s] -- Found PCL_APPS: /usr/lib/aarch64-linux-gnu/libpcl_apps.so
+[9.628s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12
+[9.629s] -- Found PCL_MODELER: /usr/include/pcl-1.12
+[9.630s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12
+[9.633s] -- Found PCL_OUTOFCORE: /usr/lib/aarch64-linux-gnu/libpcl_outofcore.so
+[9.636s] -- Found PCL_PEOPLE: /usr/lib/aarch64-linux-gnu/libpcl_people.so
+[9.714s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[9.718s] -- Found Eigen3: TRUE (found version "3.4.0")
+[9.718s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[9.903s] -- Found livox_ros2_driver: 0.0.1 (/home/kapooreng01/livox_ws/install/livox_ros2_driver/share/livox_ros2_driver/cmake)
+[9.970s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[10.009s] [33mCMake Warning (dev) at CMakeLists.txt:81 (find_package):
+[10.009s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[10.009s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[10.010s]   command to set the policy and suppress this warning.
+[10.010s] 
+[10.010s]   CMake variable PCL_ROOT is set to:
+[10.010s] 
+[10.011s]     /usr
+[10.011s] 
+[10.011s]   For compatibility, CMake is ignoring the variable.
+[10.011s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[10.011s] [0m
+[10.023s] [0mEigen:/usr/include/eigen3[0m
+[10.024s] -- PCL: /usr/include/pcl-1.12
+[11.074s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[13.025s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[13.772s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[13.783s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[13.783s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[13.783s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[13.784s]   the cmake_policy command to set the policy and suppress this warning.
+[13.784s] 
+[13.784s] Call Stack (most recent call first):
+[13.785s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[13.785s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[13.785s]   CMakeLists.txt:90 (rosidl_generate_interfaces)
+[13.786s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[13.786s] [0m
+[13.847s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6")
+[13.859s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[13.862s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[13.863s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[13.863s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[13.863s]   the cmake_policy command to set the policy and suppress this warning.
+[13.863s] 
+[13.864s] Call Stack (most recent call first):
+[13.864s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[13.864s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[13.864s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[13.865s]   CMakeLists.txt:90 (rosidl_generate_interfaces)
+[13.865s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[13.865s] [0m
+[13.924s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[13.924s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[13.924s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[13.924s]   the cmake_policy command to set the policy and suppress this warning.
+[13.924s] 
+[13.925s] Call Stack (most recent call first):
+[13.925s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[13.925s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[13.925s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[13.925s]   CMakeLists.txt:90 (rosidl_generate_interfaces)
+[13.925s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[13.925s] [0m
+[13.932s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")
+[13.932s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[13.932s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[13.932s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[13.988s] -- Found PythonExtra: .so
+[14.623s] -- Configuring done (14.4s)
+[14.799s] -- Generating done (0.2s)
+[15.059s] -- Build files have been written to: /home/kapooreng01/fastlio_ws/build/fast_lio
+[15.134s] Invoked command in '/home/kapooreng01/fastlio_ws/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake /home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2 -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kapooreng01/fastlio_ws/install/fast_lio
+[15.140s] Invoking command in '/home/kapooreng01/fastlio_ws/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake --build /home/kapooreng01/fastlio_ws/build/fast_lio -- -j6 -l6
+[15.352s] [  2%] [1m[34mGenerating C code for ROS interfaces[0m
+[15.357s] [  8%] [1m[34mGenerating C++ code for ROS interfaces[0m
+[15.357s] [  8%] [1m[34mGenerating Rust code for ROS interfaces[0m
+[15.365s] [  8%] Built target ament_cmake_python_symlink_fast_lio
+[15.831s] running egg_info
+[15.832s] creating fast_lio.egg-info
+[15.833s] writing fast_lio.egg-info/PKG-INFO
+[15.833s] writing dependency_links to fast_lio.egg-info/dependency_links.txt
+[15.834s] writing top-level names to fast_lio.egg-info/top_level.txt
+[15.834s] writing manifest file 'fast_lio.egg-info/SOURCES.txt'
+[15.838s] reading manifest file 'fast_lio.egg-info/SOURCES.txt'
+[15.839s] writing manifest file 'fast_lio.egg-info/SOURCES.txt'
+[15.910s] [  8%] Built target ament_cmake_python_build_fast_lio_egg
+[15.939s] [ 11%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_c.dir/rosidl_generator_c/fast_lio/msg/detail/pose6_d__functions.c.o[0m
+[15.956s] [ 11%] Built target fast_lio__cpp
+[15.967s] [ 19%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
+[15.967s] [ 19%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
+[15.968s] [ 19%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
+[15.992s] [ 19%] Built target fast_lio__rs
+[16.147s] [ 22%] [1m[32mLinking C shared library libfast_lio__rosidl_generator_c.so[0m
+[16.194s] [ 22%] Built target fast_lio__rosidl_generator_c
+[16.205s] [ 30%] [1m[34mGenerating C introspection for ROS interfaces[0m
+[16.206s] [ 30%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
+[16.206s] [ 30%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[16.530s] [ 33%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fast_lio/msg/pose6_d__type_support.cpp.o[0m
+[16.548s] [ 36%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fast_lio/msg/detail/pose6_d__type_support.cpp.o[0m
+[16.628s] [ 38%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fast_lio/msg/detail/dds_fastrtps/pose6_d__type_support.cpp.o[0m
+[16.778s] [ 41%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_c.dir/rosidl_typesupport_c/fast_lio/msg/pose6_d__type_support.cpp.o[0m
+[16.805s] [ 44%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fast_lio/msg/detail/pose6_d__type_support_c.cpp.o[0m
+[16.839s] [ 47%] [1m[32mLinking CXX shared library libfast_lio__rosidl_typesupport_c.so[0m
+[16.904s] [ 47%] Built target fast_lio__rosidl_typesupport_c
+[16.948s] [ 50%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fast_lio/msg/detail/pose6_d__type_support.c.o[0m
+[17.082s] [ 52%] [1m[32mLinking C shared library libfast_lio__rosidl_typesupport_introspection_c.so[0m
+[17.132s] [ 52%] Built target fast_lio__rosidl_typesupport_introspection_c
+[17.281s] [ 55%] [1m[32mLinking CXX shared library libfast_lio__rosidl_typesupport_cpp.so[0m
+[17.351s] [ 55%] Built target fast_lio__rosidl_typesupport_cpp
+[17.379s] [ 61%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/include/ikd-Tree/ikd_Tree.cpp.o[0m
+[17.379s] [ 63%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/laserMapping.cpp.o[0m
+[17.379s] [ 61%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/preprocess.cpp.o[0m
+[17.468s] [ 66%] [1m[32mLinking CXX shared library libfast_lio__rosidl_typesupport_introspection_cpp.so[0m
+[17.525s] [ 66%] Built target fast_lio__rosidl_typesupport_introspection_cpp
+[17.632s] [ 69%] [1m[32mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_c.so[0m
+[17.791s] [ 69%] Built target fast_lio__rosidl_typesupport_fastrtps_c
+[17.810s] [ 72%] [1m[32mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_cpp.so[0m
+[17.939s] [ 72%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp
+[17.960s] [ 72%] Built target fast_lio
+[17.980s] [ 75%] [1m[34mGenerating Python code for ROS interfaces[0m
+[18.794s] [ 75%] Built target fast_lio__py
+[18.820s] [ 77%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_py.dir/rosidl_generator_py/fast_lio/msg/_pose6_d_s.c.o[0m
+[19.113s] [ 80%] [1m[32mLinking C shared library rosidl_generator_py/fast_lio/libfast_lio__rosidl_generator_py.so[0m
+[19.170s] [ 80%] Built target fast_lio__rosidl_generator_py
+[19.191s] [ 83%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[19.194s] [ 86%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[19.199s] [ 88%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c.o[0m
+[19.440s] [ 91%] [1m[32mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[19.471s] [ 94%] [1m[32mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[19.493s] [ 97%] [1m[32mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[19.495s] [ 97%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext
+[19.523s] [ 97%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext
+[19.544s] [ 97%] Built target fast_lio__rosidl_typesupport_c__pyext
+[31.648s] In file included from [01m[K/usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22[m[K,
+[31.648s]                  from [01m[K/usr/include/boost/smart_ptr/detail/yield_k.hpp:23[m[K,
+[31.649s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14[m[K,
+[31.649s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock.hpp:42[m[K,
+[31.649s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25[m[K,
+[31.649s]                  from [01m[K/usr/include/boost/smart_ptr/shared_ptr.hpp:29[m[K,
+[31.649s]                  from [01m[K/usr/include/boost/shared_ptr.hpp:17[m[K,
+[31.649s]                  from [01m[K/usr/include/boost/date_time/microsec_time_clock.hpp:18[m[K,
+[31.649s]                  from [01m[K/usr/include/boost/interprocess/detail/posix_time_types_wrk.hpp:31[m[K,
+[31.649s]                  from [01m[K/usr/include/boost/interprocess/detail/os_thread_functions.hpp:36[m[K,
+[31.650s]                  from [01m[K/usr/include/boost/interprocess/sync/file_lock.hpp:26[m[K,
+[31.650s]                  from [01m[K/usr/include/pcl-1.12/pcl/io/pcd_io.h:46[m[K,
+[31.650s]                  from [01m[K/opt/ros/humble/include/pcl_conversions/pcl_conversions/pcl_conversions.h:73[m[K,
+[31.650s]                  from [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/src/IMU_Processing.hpp:18[m[K,
+[31.650s]                  from [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/src/laserMapping.cpp:47[m[K:
+[31.650s] [01m[K/usr/include/boost/bind.hpp:36:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.[m[K’
+[31.650s]    36 | [01;36m[KBOOST_PRAGMA_MESSAGE[m[K(
+[31.650s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[43.798s] In file included from [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/SOn.hpp:83[m[K,
+[43.798s]                  from [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/esekfom.hpp:49[m[K,
+[43.798s]                  from [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/use-ikfom.hpp:4[m[K,
+[43.798s]                  from [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/src/IMU_Processing.hpp:22[m[K,
+[43.799s]                  from [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/src/laserMapping.cpp:47[m[K:
+[43.799s] /home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/../src/mtkmath.hpp: In instantiation of ‘[01m[Kstd::pair<_FIter, _FIter> MTK::cos_sinc_sqrt(const scalar&) [with scalar = double][m[K’:
+[43.799s] [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/../src/mtkmath.hpp:252:52:[m[K   required from ‘[01m[Kscalar MTK::exp(MTK::vectview<scalar, dim>, MTK::vectview<const scalar, dim>, const scalar&) [with scalar = double; int n = 3][m[K’
+[43.799s] [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/S2.hpp:140:32:[m[K   required from ‘[01m[Kvoid MTK::S2<_scalar, den, num, S2_typ>::boxplus(MTK::vectview<const _scalar, 2>, MTK::S2<_scalar, den, num, S2_typ>::scalar) [with _scalar = double; int den = 98090; int num = 10000; int S2_typ = 1; MTK::S2<_scalar, den, num, S2_typ>::scalar = double][m[K’
+[43.800s] [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/use-ikfom.hpp:12:1:[m[K   required from here
+[43.800s] [01m[K/home/kapooreng01/fastlio_ws/src/FAST_LIO_ROS2/include/IKFoM_toolkit/esekfom/../mtk/types/../src/mtkmath.hpp:143:27:[m[K [01;36m[Knote: [m[Kparameter passing for argument of type ‘[01m[Kstd::pair<double, double>[m[K’ when C++17 is enabled changed to match C++14 ]8;;https://gcc.gnu.org/gcc-10/changes.html#empty_basein GCC 10.1]8;;
+[43.800s]   143 | std::pair<scalar, scalar> [01;36m[Kcos_sinc_sqrt[m[K(const scalar &x2){
+[43.800s]       |                           [01;36m[K^~~~~~~~~~~~~[m[K
+[164.660s] [100%] [1m[32mLinking CXX executable fastlio_mapping[0m
+[169.694s] [100%] Built target fastlio_mapping
+[169.746s] Invoked command in '/home/kapooreng01/fastlio_ws/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake --build /home/kapooreng01/fastlio_ws/build/fast_lio -- -j6 -l6
+[170.067s] Invoking command in '/home/kapooreng01/fastlio_ws/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake --install /home/kapooreng01/fastlio_ws/build/fast_lio
+[170.223s] -- Install configuration: "Release"
+[170.224s] -- Execute custom install script
+[170.225s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio
+[170.235s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.h
+[170.243s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.h
+[170.254s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.h
+[170.262s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.h
+[170.271s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_c__visibility_control.h
+[170.281s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/library_path.sh
+[170.291s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/library_path.dsv
+[170.304s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h
+[170.315s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[170.327s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__builder.hpp
+[170.338s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.hpp
+[170.349s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__traits.hpp
+[170.360s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.hpp
+[170.367s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.hpp
+[170.379s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_cpp__visibility_control.hpp
+[170.390s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp
+[170.402s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[170.411s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h
+[170.420s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[170.431s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp
+[170.441s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/pythonpath.sh
+[170.452s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/pythonpath.dsv
+[170.461s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/PKG-INFO
+[170.470s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/SOURCES.txt
+[170.480s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/dependency_links.txt
+[170.489s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/top_level.txt
+[170.501s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py
+[170.511s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c
+[170.520s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c
+[170.530s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c
+[170.539s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[170.551s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[170.560s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[170.570s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/libfast_lio__rosidl_generator_py.so
+[170.580s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py
+[170.592s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py
+[170.603s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d_s.c
+[170.617s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[170.618s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[170.620s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[170.620s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/rust_packages/fast_lio
+[170.632s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/Cargo.toml
+[170.644s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/build.rs
+[170.656s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/src/lib.rs
+[170.664s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/src/msg.rs
+[170.674s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/src/msg/rmw.rs
+[170.686s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/msg/Pose6D.idl
+[170.697s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/msg/Pose6D.msg
+[170.708s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/fast_lio/fastlio_mapping
+[170.722s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/avia.yaml
+[170.733s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/horizon.yaml
+[170.744s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/mid360.yaml
+[170.758s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/ouster64.yaml
+[170.767s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/velodyne.yaml
+[170.778s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch
+[170.789s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/launch/mapping.launch.py
+[170.800s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rviz/fastlio.rviz
+[170.810s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio
+[170.820s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio
+[170.832s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh
+[170.842s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv
+[170.855s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/path.sh
+[170.864s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/path.dsv
+[170.875s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.bash
+[170.883s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.sh
+[170.894s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.zsh
+[170.906s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.dsv
+[170.918s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/package.dsv
+[170.930s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/packages/fast_lio
+[170.940s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake
+[170.953s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake
+[170.962s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake
+[170.971s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake
+[170.979s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[170.988s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake
+[170.998s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[171.007s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake
+[171.018s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake
+[171.028s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/package.xml
+[171.037s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so
+[171.042s] -- Set non-toolchain portion of runtime path of "/home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so" to ""
+[171.042s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so
+[171.043s] -- Set non-toolchain portion of runtime path of "/home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so" to ""
+[171.043s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so
+[171.046s] -- Set non-toolchain portion of runtime path of "/home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so" to ""
+[171.046s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so
+[171.047s] -- Set non-toolchain portion of runtime path of "/home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so" to ""
+[171.047s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so
+[171.048s] -- Set non-toolchain portion of runtime path of "/home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so" to ""
+[171.048s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so
+[171.050s] -- Set non-toolchain portion of runtime path of "/home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so" to ""
+[171.051s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so
+[171.052s] -- Set non-toolchain portion of runtime path of "/home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so" to ""
+[171.146s] Listing '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio'...
+[171.146s] Compiling '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py'...
+[171.146s] Listing '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg'...
+[171.146s] Compiling '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py'...
+[171.146s] Compiling '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py'...
+[171.158s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so
+[171.158s] -- Set non-toolchain portion of runtime path of "/home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so" to ""
+[171.158s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake
+[171.161s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake
+[171.162s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake
+[171.163s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake
+[171.164s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cppExport.cmake
+[171.165s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake
+[171.166s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[171.166s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake
+[171.167s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake
+[171.168s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake
+[171.169s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake
+[171.170s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake
+[171.171s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake
+[171.171s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake
+[171.172s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake
+[171.172s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake
+[171.173s] -- Installing: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake
+[171.185s] Invoked command in '/home/kapooreng01/fastlio_ws/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake --install /home/kapooreng01/fastlio_ws/build/fast_lio

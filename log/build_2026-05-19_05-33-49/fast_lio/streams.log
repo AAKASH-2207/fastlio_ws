@@ -1,0 +1,139 @@
+[0.030s] Invoking command in '/home/kapooreng01/fastlio_ws/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake --build /home/kapooreng01/fastlio_ws/build/fast_lio -- -j6 -l6
+[0.244s] [  2%] Built target fast_lio__rs
+[0.250s] [  5%] Built target fast_lio__cpp
+[0.254s] [ 13%] Built target fast_lio__rosidl_generator_c
+[0.254s] [ 13%] Built target ament_cmake_python_symlink_fast_lio
+[0.280s] [ 22%] Built target fast_lio__rosidl_typesupport_cpp
+[0.286s] [ 41%] Built target fast_lio__rosidl_typesupport_introspection_c
+[0.286s] [ 41%] Built target fast_lio__rosidl_typesupport_introspection_cpp
+[0.287s] [ 47%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp
+[0.288s] [ 55%] Built target fast_lio__rosidl_typesupport_fastrtps_c
+[0.288s] [ 63%] Built target fast_lio__rosidl_typesupport_c
+[0.318s] [ 63%] Built target fast_lio
+[0.348s] [ 66%] Built target fast_lio__py
+[0.363s] [ 69%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/preprocess.cpp.o[0m
+[0.374s] [ 75%] Built target fast_lio__rosidl_generator_py
+[0.401s] [ 80%] Built target fast_lio__rosidl_typesupport_c__pyext
+[0.402s] [ 86%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext
+[0.408s] [ 91%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext
+[0.793s] running egg_info
+[0.795s] writing fast_lio.egg-info/PKG-INFO
+[0.795s] writing dependency_links to fast_lio.egg-info/dependency_links.txt
+[0.796s] writing top-level names to fast_lio.egg-info/top_level.txt
+[0.801s] reading manifest file 'fast_lio.egg-info/SOURCES.txt'
+[0.802s] writing manifest file 'fast_lio.egg-info/SOURCES.txt'
+[0.869s] [ 91%] Built target ament_cmake_python_build_fast_lio_egg
+[18.450s] [ 94%] [1m[32mLinking CXX executable fastlio_mapping[0m
+[22.149s] [100%] Built target fastlio_mapping
+[22.167s] Invoked command in '/home/kapooreng01/fastlio_ws/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake --build /home/kapooreng01/fastlio_ws/build/fast_lio -- -j6 -l6
+[22.360s] Invoking command in '/home/kapooreng01/fastlio_ws/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake --install /home/kapooreng01/fastlio_ws/build/fast_lio
+[22.526s] -- Install configuration: "Release"
+[22.527s] -- Execute custom install script
+[22.528s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio
+[22.529s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.h
+[22.529s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.h
+[22.529s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.h
+[22.530s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.h
+[22.530s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_c__visibility_control.h
+[22.530s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/library_path.sh
+[22.531s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/library_path.dsv
+[22.531s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h
+[22.531s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[22.531s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__builder.hpp
+[22.532s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.hpp
+[22.532s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__traits.hpp
+[22.532s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.hpp
+[22.533s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.hpp
+[22.533s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_cpp__visibility_control.hpp
+[22.533s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp
+[22.533s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[22.534s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h
+[22.534s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[22.534s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp
+[22.535s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/pythonpath.sh
+[22.535s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/pythonpath.dsv
+[22.535s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/PKG-INFO
+[22.535s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/SOURCES.txt
+[22.536s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/dependency_links.txt
+[22.536s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/top_level.txt
+[22.536s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py
+[22.537s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c
+[22.537s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c
+[22.537s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c
+[22.538s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[22.538s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[22.538s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[22.538s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/libfast_lio__rosidl_generator_py.so
+[22.539s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py
+[22.539s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py
+[22.539s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d_s.c
+[22.540s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[22.540s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[22.540s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[22.540s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/rust_packages/fast_lio
+[22.541s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/Cargo.toml
+[22.541s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/build.rs
+[22.541s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/src/lib.rs
+[22.542s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/src/msg.rs
+[22.542s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rust/src/msg/rmw.rs
+[22.542s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/msg/Pose6D.idl
+[22.542s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/msg/Pose6D.msg
+[22.543s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/fast_lio/fastlio_mapping
+[22.543s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/horizon.yaml
+[22.543s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/mid360.yaml
+[22.544s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/mid40.yaml
+[22.544s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/ouster64.yaml
+[22.544s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/config/velodyne.yaml
+[22.545s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch
+[22.545s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/launch/mapping.launch.py
+[22.545s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/rviz/fastlio.rviz
+[22.545s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio
+[22.546s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio
+[22.546s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh
+[22.546s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv
+[22.546s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/path.sh
+[22.547s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/environment/path.dsv
+[22.547s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.bash
+[22.547s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.sh
+[22.547s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.zsh
+[22.547s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/local_setup.dsv
+[22.548s] -- Symlinking: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/package.dsv
+[22.555s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/ament_index/resource_index/packages/fast_lio
+[22.555s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake
+[22.555s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake
+[22.556s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake
+[22.556s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake
+[22.556s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[22.557s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake
+[22.557s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[22.557s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake
+[22.557s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake
+[22.558s] -- Up-to-date symlink: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/package.xml
+[22.558s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so
+[22.558s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so
+[22.558s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so
+[22.559s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so
+[22.559s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so
+[22.559s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so
+[22.559s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so
+[22.629s] Listing '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio'...
+[22.629s] Listing '/home/kapooreng01/fastlio_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg'...
+[22.640s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so
+[22.641s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake
+[22.641s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake
+[22.642s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake
+[22.643s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake
+[22.643s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cppExport.cmake
+[22.643s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake
+[22.643s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[22.644s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake
+[22.644s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake
+[22.644s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake
+[22.644s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake
+[22.645s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake
+[22.645s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake
+[22.645s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake
+[22.646s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake
+[22.646s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake
+[22.647s] -- Up-to-date: /home/kapooreng01/fastlio_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake
+[22.649s] Invoked command in '/home/kapooreng01/fastlio_ws/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kapooreng01/ros_imu_ws/install/imu_ros2_device:/opt/ros/humble /home/kapooreng01/.local/bin/cmake --install /home/kapooreng01/fastlio_ws/build/fast_lio
